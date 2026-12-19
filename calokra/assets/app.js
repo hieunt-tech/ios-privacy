@@ -6,8 +6,8 @@
   "use strict";
 
   var LANGS = [
-    ["en", "English"], ["vi", "Tiếng Việt"], ["de", "Deutsch"], ["es", "Español"],
-    ["fr", "Français"], ["ja", "日本語"], ["nl", "Nederlands"], ["pt-BR", "Português (Brasil)"]
+    ["en", "🇬🇧 English"], ["vi", "🇻🇳 Tiếng Việt"], ["de", "🇩🇪 Deutsch"], ["es", "🇲🇽 Español"],
+    ["fr", "🇫🇷 Français"], ["ja", "🇯🇵 日本語"], ["nl", "🇳🇱 Nederlands"], ["pt-BR", "🇧🇷 Português (Brasil)"]
   ];
   var CODES = LANGS.map(function (l) { return l[0]; });
   var KEY = "calokra.lang";
