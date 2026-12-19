@@ -320,30 +320,8 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
 
 /* ---------- Calokra additions ---------- */
 
-/* Each page carries its English and Vietnamese copy; only the chosen one shows. */
-html[data-lang="vi"] [data-l="en"],
-html:not([data-lang="vi"]) [data-l="vi"] { display: none !important; }
-
-.lang-switch {
-  display: inline-flex;
-  padding: 3px;
-  gap: 2px;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 999px;
-}
-.lang-switch button {
-  font: inherit;
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--muted);
-  background: transparent;
-  border: 0;
-  border-radius: 999px;
-  padding: 4px 11px;
-  cursor: pointer;
-}
-.lang-switch button[aria-pressed="true"] { color: var(--accent-ink); background: var(--accent); }
+/* While a translation loads, keep the English copy from flashing. */
+html.i18n-pending main, html.i18n-pending .site-footer { visibility: hidden; }
 
 .toc { columns: 2; column-gap: 28px; padding-left: 1.2em !important; }
 .toc li { break-inside: avoid; }

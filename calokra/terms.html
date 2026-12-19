@@ -10,336 +10,185 @@
   <link rel="icon" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/icon.png">
   <link rel="stylesheet" href="assets/style.css">
-  <script>try{var q=new URLSearchParams(location.search).get("lang")||(location.hash.match(/^#(en|vi)-/)||[])[1]||localStorage.getItem("calokra.lang")||((navigator.languages||[])[0]||navigator.language||"");if(/^vi/i.test(q))document.documentElement.dataset.lang="vi"}catch(e){}</script>
+  <script>(function(){try{var q=new URLSearchParams(location.search).get("lang")||localStorage.getItem("calokra.lang")||((navigator.languages||[])[0]||navigator.language||"en");var b=String(q).toLowerCase().split(/[-_]/)[0];if(/^(vi|de|es|fr|ja|nl|pt)$/.test(b)){var r=document.documentElement;r.classList.add("i18n-pending");setTimeout(function(){r.classList.remove("i18n-pending")},2500)}}catch(e){}})();</script>
 </head>
-<body data-title-en="Terms of Use · Calokra" data-title-vi="Điều khoản sử dụng · Calokra">
+<body data-title="t.title">
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="./"><img src="assets/icon.png" alt="">Calokra</a>
       <nav class="nav">
-        <a href="privacy.html"><span data-l="en">Privacy</span><span data-l="vi">Quyền riêng tư</span></a>
-        <a href="terms.html" aria-current="page"><span data-l="en">Terms</span><span data-l="vi">Điều khoản</span></a>
+        <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+        <a href="terms.html" aria-current="page" data-i18n="nav.terms">Terms</a>
       </nav>
-      <div class="lang-switch" role="group" aria-label="Language / Ngôn ngữ">
-        <button type="button" data-set="en" lang="en" aria-pressed="true">EN</button>
-        <button type="button" data-set="vi" lang="vi" aria-pressed="false">VI</button>
-      </div>
+      <label class="lang">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <select id="lang" aria-label="Language" data-i18n-aria="lang.label"></select>
+      </label>
     </div>
   </header>
 
   <main class="wrap">
     <section class="hero">
-      <img class="app-icon" src="assets/icon.png" alt="Calokra">
-      <p class="eyebrow"><span data-l="en">Terms of Use</span><span data-l="vi">Điều khoản sử dụng</span></p>
-      <h1 data-l="en">The ground rules for Calokra.</h1>
-      <h1 data-l="vi">Những điều cần biết khi dùng Calokra.</h1>
-      <p class="lead" data-l="en">These terms apply when you download or use Calokra, create an account, or subscribe to Calokra Plus.</p>
-      <p class="lead" data-l="vi">Các điều khoản này áp dụng khi bạn tải về hoặc sử dụng Calokra, tạo tài khoản hay đăng ký Calokra Plus.</p>
+      <picture>
+        <source srcset="assets/icon-scan-dark.png" media="(prefers-color-scheme: dark)">
+        <img class="app-icon" src="assets/icon-scan.png" alt="Calokra">
+      </picture>
+      <p class="eyebrow" data-i18n="t.title">Terms of Use</p>
+      <h1 data-i18n="t.hero">The ground rules for Calokra.</h1>
+      <p class="lead" data-i18n="t.lead">These terms apply when you download or use Calokra, create an account, or subscribe to Calokra Plus.</p>
     </section>
 
-    <!-- ===================== ENGLISH ===================== -->
-    <div data-l="en" lang="en">
-      <div class="note"><p><strong>Calokra is not medical advice.</strong> Calorie targets, nutrition estimates, health scores and Kori’s answers are general information to support healthy habits. They do not replace a doctor, dietitian or other qualified professional.</p></div>
+    <div class="note"><p data-i18n-html="t.note"><strong>Calokra is not medical advice.</strong> Calorie targets, nutrition estimates, health scores and Kori’s answers are general information to support healthy habits. They do not replace a doctor, dietitian or other qualified professional.</p></div>
 
-      <section class="card">
-        <h2>Contents</h2>
-        <ol class="toc">
-          <li><a href="#en-accept">Accepting these terms</a></li>
-          <li><a href="#en-medical">Health disclaimer</a></li>
-          <li><a href="#en-account">Eligibility and your account</a></li>
-          <li><a href="#en-plus">Calokra Plus subscriptions</a></li>
-          <li><a href="#en-ai">AI features, limits and ads</a></li>
-          <li><a href="#en-content">Your content</a></li>
-          <li><a href="#en-partner">Partner connection</a></li>
-          <li><a href="#en-use">Acceptable use</a></li>
-          <li><a href="#en-third">Third-party services and data</a></li>
-          <li><a href="#en-ip">Our intellectual property</a></li>
-          <li><a href="#en-end">Suspension and termination</a></li>
-          <li><a href="#en-warranty">Disclaimer of warranties</a></li>
-          <li><a href="#en-liability">Limitation of liability</a></li>
-          <li><a href="#en-apple">Apple terms</a></li>
-          <li><a href="#en-law">Governing law and disputes</a></li>
-          <li><a href="#en-changes">Changes and contact</a></li>
-        </ol>
-      </section>
+    <section class="card">
+      <h2 data-i18n="toc">Contents</h2>
+      <ol class="toc" data-i18n-html="t.toc">
+        <li><a href="#accept">Accepting these terms</a></li>
+        <li><a href="#medical">Health disclaimer</a></li>
+        <li><a href="#account">Eligibility and your account</a></li>
+        <li><a href="#plus">Calokra Plus subscriptions</a></li>
+        <li><a href="#ai">AI features, limits and ads</a></li>
+        <li><a href="#content">Your content</a></li>
+        <li><a href="#partner">Partner connection</a></li>
+        <li><a href="#use">Acceptable use</a></li>
+        <li><a href="#third">Third-party services and data</a></li>
+        <li><a href="#ip">Our intellectual property</a></li>
+        <li><a href="#end">Suspension and termination</a></li>
+        <li><a href="#warranty">Disclaimer of warranties</a></li>
+        <li><a href="#liability">Limitation of liability</a></li>
+        <li><a href="#apple">Apple terms</a></li>
+        <li><a href="#law">Governing law and disputes</a></li>
+        <li><a href="#changes">Changes and contact</a></li>
+      </ol>
+    </section>
 
-      <section class="card" id="en-accept">
-        <h2><span class="num">1.</span>Accepting these terms</h2>
-        <p>These Terms of Use (“Terms”) are an agreement between you and the developer of Calokra (“Calokra”, “we”, “us”). By downloading, accessing or using the Calokra app, its widgets or related services (together, the “Service”), you agree to these Terms and to our <a href="privacy.html">Privacy Policy</a>. If you do not agree, please do not use the Service.</p>
-      </section>
+    <section class="card" id="accept" data-i18n-html="t.accept">
+      <h2><span class="num">1.</span>Accepting these terms</h2>
+      <p>These Terms of Use (“Terms”) are an agreement between you and the developer of Calokra (“Calokra”, “we”, “us”). By downloading, accessing or using the Calokra app, its widgets or related services (together, the “Service”), you agree to these Terms and to our <a href="privacy.html">Privacy Policy</a>. If you do not agree, please do not use the Service.</p>
+    </section>
 
-      <section class="card" id="en-medical">
-        <h2><span class="num">2.</span>Health disclaimer</h2>
-        <ul>
-          <li>Calokra is a wellness and journaling tool. It is <strong>not a medical device</strong> and does not diagnose, treat, cure or prevent any disease.</li>
-          <li>Calorie and nutrient values, portion estimates, food recognition from photos, targets, health scores, meal plans and AI answers are <strong>estimates</strong> and may be inaccurate or incomplete. Always check food labels and use your own judgement.</li>
-          <li>Talk to a qualified health professional before changing your diet, fasting or exercise routine — especially if you are pregnant or breastfeeding, under 18, have or have had an eating disorder, diabetes, kidney, heart or other medical conditions, or take medication.</li>
-          <li>Stop using a feature and seek professional help if it makes you feel anxious about food or your body. In an emergency, contact local emergency services right away.</li>
-        </ul>
-      </section>
+    <section class="card" id="medical" data-i18n-html="t.medical">
+      <h2><span class="num">2.</span>Health disclaimer</h2>
+      <ul>
+        <li>Calokra is a wellness and journaling tool. It is <strong>not a medical device</strong> and does not diagnose, treat, cure or prevent any disease.</li>
+        <li>Calorie and nutrient values, portion estimates, food recognition from photos, targets, health scores, meal plans and AI answers are <strong>estimates</strong> and may be inaccurate or incomplete. Always check food labels and use your own judgement.</li>
+        <li>Talk to a qualified health professional before changing your diet, fasting or exercise routine — especially if you are pregnant or breastfeeding, under 18, have or have had an eating disorder, diabetes, kidney, heart or other medical conditions, or take medication.</li>
+        <li>Stop using a feature and seek professional help if it makes you feel anxious about food or your body. In an emergency, contact local emergency services right away.</li>
+      </ul>
+    </section>
 
-      <section class="card" id="en-account">
-        <h2><span class="num">3.</span>Eligibility and your account</h2>
-        <ul>
-          <li>You must be at least 13 years old to use Calokra. If you are under 18, or under the age of majority where you live, you may use it only with the permission and involvement of a parent or guardian.</li>
-          <li>Some features require an account, created with email and password, Sign in with Apple or Google. Give accurate information, keep your password secure, and tell us if you suspect unauthorised access. You are responsible for activity under your account.</li>
-          <li>You can delete your account at any time in <em>Profile ▸ Account ▸ Delete Account</em>. Deleting the account does not cancel an App Store subscription — see section 4.</li>
-        </ul>
-      </section>
+    <section class="card" id="account" data-i18n-html="t.account">
+      <h2><span class="num">3.</span>Eligibility and your account</h2>
+      <ul>
+        <li>You must be at least 13 years old to use Calokra. If you are under 18, or under the age of majority where you live, you may use it only with the permission and involvement of a parent or guardian.</li>
+        <li>Some features require an account, created with email and password, Sign in with Apple or Google. Give accurate information, keep your password secure, and tell us if you suspect unauthorised access. You are responsible for activity under your account.</li>
+        <li>You can delete your account at any time in <em>Profile ▸ Account ▸ Delete Account</em>. Deleting the account does not cancel an App Store subscription — see section 4.</li>
+      </ul>
+    </section>
 
-      <section class="card" id="en-plus">
-        <h2><span class="num">4.</span>Calokra Plus subscriptions</h2>
-        <ul>
-          <li>Calokra is free to download. <strong>Calokra Plus</strong> is an optional auto-renewing subscription that unlocks extra features and higher daily limits. Plans, prices and included benefits are shown in the app before you buy and may vary by country.</li>
-          <li>Payment is charged to your Apple ID at confirmation of purchase. <strong>Your subscription renews automatically</strong> for the same period and price unless you turn off auto-renew at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the end of the current period.</li>
-          <li>You can manage or cancel your subscription in <em>Settings ▸ [your name] ▸ Subscriptions</em> on your iPhone, or from <em>Manage Subscription</em> in the app. Cancelling stops future renewals; you keep Plus until the end of the period you paid for.</li>
-          <li>If a free trial or introductory offer is available, any unused part of it is forfeited when you buy a subscription. Unless you cancel at least 24 hours before the trial ends, it converts to a paid subscription.</li>
-          <li>Purchases are processed by Apple and are subject to Apple’s terms. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>; we cannot issue refunds for App Store purchases ourselves.</li>
-          <li>Use <em>Restore Purchases</em> to bring Plus to a new device or after reinstalling. If you change prices, we will give notice as required by Apple and applicable law.</li>
-        </ul>
-      </section>
+    <section class="card" id="plus" data-i18n-html="t.plus">
+      <h2><span class="num">4.</span>Calokra Plus subscriptions</h2>
+      <ul>
+        <li>Calokra is free to download. <strong>Calokra Plus</strong> is an optional auto-renewing subscription that unlocks extra features and higher daily limits. Plans, prices and included benefits are shown in the app before you buy and may vary by country.</li>
+        <li>Payment is charged to your Apple ID at confirmation of purchase. <strong>Your subscription renews automatically</strong> for the same period and price unless you turn off auto-renew at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the end of the current period.</li>
+        <li>You can manage or cancel your subscription in <em>Settings ▸ [your name] ▸ Subscriptions</em> on your iPhone, or from <em>Manage Subscription</em> in the app. Cancelling stops future renewals; you keep Plus until the end of the period you paid for.</li>
+        <li>If a free trial or introductory offer is available, any unused part of it is forfeited when you buy a subscription. Unless you cancel at least 24 hours before the trial ends, it converts to a paid subscription.</li>
+        <li>Purchases are processed by Apple and are subject to Apple’s terms. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>; we cannot issue refunds for App Store purchases ourselves.</li>
+        <li>Use <em>Restore Purchases</em> to bring Plus to a new device or after reinstalling. If prices change, we will give notice as required by Apple and applicable law.</li>
+      </ul>
+    </section>
 
-      <section class="card" id="en-ai">
-        <h2><span class="num">5.</span>AI features, limits and ads</h2>
-        <ul>
-          <li>Kori, online food recognition, food advice, meal plans and summaries use generative AI. Output is produced automatically, can be wrong, and does not reflect our own views. Review it before relying on it, and check any meal it adds to your journal.</li>
-          <li>AI features have daily limits that depend on your plan (Free or Plus). Limits exist to keep the Service fair and affordable and may change; current limits are shown in the app.</li>
-          <li>On the Free plan, you may be able to watch an optional rewarded ad to receive extra uses. Rewards have no cash value and cannot be transferred.</li>
-          <li>Do not use AI features to obtain medical diagnoses, to generate harmful content, or to try to extract the underlying prompts or models.</li>
-        </ul>
-      </section>
+    <section class="card" id="ai" data-i18n-html="t.ai">
+      <h2><span class="num">5.</span>AI features, limits and ads</h2>
+      <ul>
+        <li>Kori, online food recognition, food advice, meal plans and summaries use generative AI. Output is produced automatically, can be wrong, and does not reflect our own views. Review it before relying on it, and check any meal it adds to your journal.</li>
+        <li>AI features have daily limits that depend on your plan (Free or Plus). Limits exist to keep the Service fair and affordable and may change; current limits are shown in the app.</li>
+        <li>On the Free plan, you may be able to watch an optional rewarded ad to receive extra uses. Rewards have no cash value and cannot be transferred.</li>
+        <li>Do not use AI features to obtain medical diagnoses, to generate harmful content, or to try to extract the underlying prompts or models.</li>
+      </ul>
+    </section>
 
-      <section class="card" id="en-content">
-        <h2><span class="num">6.</span>Your content</h2>
-        <p>You keep ownership of the journal entries, photos, messages and other content you add (“Your Content”). You give us a limited, worldwide, non-exclusive, royalty-free licence to store, process, display and transmit Your Content only as needed to operate, secure and improve the Service for you and as described in the Privacy Policy. This licence ends when you delete Your Content or your account, except for copies kept for the periods described in the Privacy Policy.</p>
-        <p>You are responsible for Your Content and confirm that you have the right to upload it. Do not upload photos of other people without their permission.</p>
-      </section>
+    <section class="card" id="content" data-i18n-html="t.content">
+      <h2><span class="num">6.</span>Your content</h2>
+      <p>You keep ownership of the journal entries, photos, messages and other content you add (“Your Content”). You give us a limited, worldwide, non-exclusive, royalty-free licence to store, process, display and transmit Your Content only as needed to operate, secure and improve the Service for you and as described in the Privacy Policy. This licence ends when you delete Your Content or your account, except for copies kept for the periods described in the Privacy Policy.</p>
+      <p>You are responsible for Your Content and confirm that you have the right to upload it. Do not upload photos of other people without their permission.</p>
+    </section>
 
-      <section class="card" id="en-partner">
-        <h2><span class="num">7.</span>Partner connection</h2>
-        <p>Partner connection lets two accounts share selected information, reactions and reminders. Only connect with someone you trust, choose carefully what you share, and be kind. You can change sharing or disconnect at any time. We are not responsible for what a connected partner does with information you choose to share.</p>
-      </section>
+    <section class="card" id="partner" data-i18n-html="t.partner">
+      <h2><span class="num">7.</span>Partner connection</h2>
+      <p>Partner connection lets two accounts share selected information, reactions and reminders. Only connect with someone you trust, choose carefully what you share, and be kind. You can change sharing or disconnect at any time. We are not responsible for what a connected partner does with information you choose to share.</p>
+    </section>
 
-      <section class="card" id="en-use">
-        <h2><span class="num">8.</span>Acceptable use</h2>
-        <p>You agree not to:</p>
-        <ul>
-          <li>break any law or use the Service to harass, threaten or harm anyone;</li>
-          <li>upload unlawful, sexual, violent or hateful content, or content that infringes others’ rights;</li>
-          <li>access another person’s account or data without permission;</li>
-          <li>reverse engineer, scrape, overload or interfere with the Service, bypass limits or security measures, or use bots or automated means to access it;</li>
-          <li>resell, rent or commercially exploit the Service or its content without our written permission.</li>
-        </ul>
-      </section>
+    <section class="card" id="use" data-i18n-html="t.use">
+      <h2><span class="num">8.</span>Acceptable use</h2>
+      <p>You agree not to:</p>
+      <ul>
+        <li>break any law or use the Service to harass, threaten or harm anyone;</li>
+        <li>upload unlawful, sexual, violent or hateful content, or content that infringes others’ rights;</li>
+        <li>access another person’s account or data without permission;</li>
+        <li>reverse engineer, scrape, overload or interfere with the Service, bypass limits or security measures, or use bots or automated means to access it;</li>
+        <li>resell, rent or commercially exploit the Service or its content without our written permission.</li>
+      </ul>
+    </section>
 
-      <section class="card" id="en-third">
-        <h2><span class="num">9.</span>Third-party services and data</h2>
-        <p>The Service works with third-party services such as Apple Health, Sign in with Apple, Google Sign-In, Google AdMob and Google Gemini. Their own terms and privacy policies apply to your use of them. Some product data comes from <a href="https://world.openfoodfacts.org" target="_blank" rel="noopener">Open Food Facts</a>, available under the Open Database License; food data from third parties is provided as-is and may contain errors. Links to outside websites are provided for convenience and we are not responsible for their content.</p>
-      </section>
+    <section class="card" id="third" data-i18n-html="t.third">
+      <h2><span class="num">9.</span>Third-party services and data</h2>
+      <p>The Service works with third-party services such as Apple Health, Sign in with Apple, Google Sign-In, Google AdMob and Google Gemini. Their own terms and privacy policies apply to your use of them. Some product data comes from <a href="https://world.openfoodfacts.org" target="_blank" rel="noopener">Open Food Facts</a>, available under the Open Database License; food data from third parties is provided as-is and may contain errors. Links to outside websites are provided for convenience and we are not responsible for their content.</p>
+    </section>
 
-      <section class="card" id="en-ip">
-        <h2><span class="num">10.</span>Our intellectual property</h2>
-        <p>The Service — including the app, design, Kori character, logos, food database as compiled by us, text and software — is owned by us or our licensors and protected by law. We grant you a personal, non-exclusive, non-transferable, revocable licence to use the app on Apple devices you own or control, for your own non-commercial use, under these Terms. Feedback you send us may be used freely to improve Calokra.</p>
-      </section>
+    <section class="card" id="ip" data-i18n-html="t.ip">
+      <h2><span class="num">10.</span>Our intellectual property</h2>
+      <p>The Service — including the app, design, the Kori character, logos, our compiled food database, text and software — is owned by us or our licensors and protected by law. We grant you a personal, non-exclusive, non-transferable, revocable licence to use the app on Apple devices you own or control, for your own non-commercial use, under these Terms. Feedback you send us may be used freely to improve Calokra.</p>
+    </section>
 
-      <section class="card" id="en-end">
-        <h2><span class="num">11.</span>Suspension and termination</h2>
-        <p>You can stop using the Service at any time. We may suspend or end your access, or remove content, if you seriously or repeatedly break these Terms, if required by law, or to protect users or the Service. Where reasonable we will tell you first. We may also change, add or discontinue features; if we shut down a paid feature for good, we will give reasonable notice. Sections that by their nature should survive (such as 6, 10, 12, 13 and 15) survive termination.</p>
-      </section>
+    <section class="card" id="end" data-i18n-html="t.end">
+      <h2><span class="num">11.</span>Suspension and termination</h2>
+      <p>You can stop using the Service at any time. We may suspend or end your access, or remove content, if you seriously or repeatedly break these Terms, if required by law, or to protect users or the Service. Where reasonable we will tell you first. We may also change, add or discontinue features; if we shut down a paid feature for good, we will give reasonable notice. Sections that by their nature should survive (such as 6, 10, 12, 13 and 15) survive termination.</p>
+    </section>
 
-      <section class="card" id="en-warranty">
-        <h2><span class="num">12.</span>Disclaimer of warranties</h2>
-        <p class="caps">To the fullest extent permitted by law, the Service is provided “as is” and “as available”, without warranties of any kind, express or implied, including fitness for a particular purpose, accuracy of nutrition or health information, and uninterrupted or error-free operation.</p>
-        <p>Nothing in these Terms limits rights you have as a consumer that cannot be limited by contract under the law where you live.</p>
-      </section>
+    <section class="card" id="warranty" data-i18n-html="t.warranty">
+      <h2><span class="num">12.</span>Disclaimer of warranties</h2>
+      <p>To the fullest extent permitted by law, the Service is provided <strong>“as is”</strong> and <strong>“as available”</strong>, without warranties of any kind, express or implied, including fitness for a particular purpose, accuracy of nutrition or health information, and uninterrupted or error-free operation.</p>
+      <p>Nothing in these Terms limits rights you have as a consumer that cannot be limited by contract under the law where you live.</p>
+    </section>
 
-      <section class="card" id="en-liability">
-        <h2><span class="num">13.</span>Limitation of liability</h2>
-        <p class="caps">To the fullest extent permitted by law, we are not liable for any indirect, incidental, special, consequential or punitive damages, or for loss of data, profits or goodwill, or for any health outcome resulting from decisions you make based on the Service. Our total liability for any claim relating to the Service is limited to the greater of the amount you paid for Calokra Plus in the 12 months before the claim, or USD 50.</p>
-        <p>These limits do not apply to liability for death or personal injury caused by our negligence, fraud, or anything else that cannot be limited by law.</p>
-      </section>
+    <section class="card" id="liability" data-i18n-html="t.liability">
+      <h2><span class="num">13.</span>Limitation of liability</h2>
+      <p>To the fullest extent permitted by law, we are not liable for any indirect, incidental, special, consequential or punitive damages, for loss of data, profits or goodwill, or for any health outcome resulting from decisions you make based on the Service.</p>
+      <p>This does not apply to liability for death or personal injury caused by our negligence, fraud, or anything else that cannot be limited by law.</p>
+    </section>
 
-      <section class="card" id="en-apple">
-        <h2><span class="num">14.</span>Apple terms</h2>
-        <p>If you downloaded Calokra from the App Store, you also agree that:</p>
-        <ul>
-          <li>these Terms are between you and us, not Apple, and we — not Apple — are solely responsible for the app and its content;</li>
-          <li>Apple has no obligation to provide maintenance or support for the app;</li>
-          <li>if the app fails to conform to any applicable warranty, you may notify Apple and Apple will refund the purchase price (if any); to the maximum extent permitted by law, Apple has no other warranty obligation for the app;</li>
-          <li>Apple is not responsible for addressing any claims by you or third parties relating to the app, including product liability claims, claims that the app fails to meet legal or regulatory requirements, consumer protection, privacy or similar claims, or intellectual-property infringement claims;</li>
-          <li>you represent that you are not located in a country subject to a U.S. Government embargo or designated as a “terrorist supporting” country, and are not on any U.S. Government list of prohibited or restricted parties;</li>
-          <li>you must comply with applicable third-party terms when using the app, and your use is also subject to the Usage Rules in the <a href="https://www.apple.com/legal/internet-services/itunes/" target="_blank" rel="noopener">Apple Media Services Terms</a>;</li>
-          <li>Apple and its subsidiaries are third-party beneficiaries of these Terms and, once you accept them, Apple may enforce them against you.</li>
-        </ul>
-      </section>
+    <section class="card" id="apple" data-i18n-html="t.apple">
+      <h2><span class="num">14.</span>Apple terms</h2>
+      <p>If you downloaded Calokra from the App Store, you also agree that:</p>
+      <ul>
+        <li>these Terms are between you and us, not Apple, and we — not Apple — are solely responsible for the app and its content;</li>
+        <li>Apple has no obligation to provide maintenance or support for the app;</li>
+        <li>if the app fails to conform to any applicable warranty, you may notify Apple and Apple will refund the purchase price (if any); to the maximum extent permitted by law, Apple has no other warranty obligation for the app;</li>
+        <li>Apple is not responsible for addressing any claims by you or third parties relating to the app, including product liability claims, claims that the app fails to meet legal or regulatory requirements, consumer protection, privacy or similar claims, or intellectual-property infringement claims;</li>
+        <li>you represent that you are not located in a country subject to a U.S. Government embargo or designated as a “terrorist supporting” country, and are not on any U.S. Government list of prohibited or restricted parties;</li>
+        <li>you must comply with applicable third-party terms when using the app, and your use is also subject to the Usage Rules in the <a href="https://www.apple.com/legal/internet-services/itunes/" target="_blank" rel="noopener">Apple Media Services Terms</a>;</li>
+        <li>Apple and its subsidiaries are third-party beneficiaries of these Terms and, once you accept them, Apple may enforce them against you.</li>
+      </ul>
+    </section>
 
-      <section class="card" id="en-law">
-        <h2><span class="num">15.</span>Governing law and disputes</h2>
-        <p>These Terms are governed by the laws of Vietnam, without regard to conflict-of-law rules. If you live in another country, you also keep the protection of mandatory consumer laws there. Please contact us first so we can try to resolve any concern informally; if we cannot, disputes will be handled by the competent courts of Vietnam or of your place of residence where the law gives you that right.</p>
-        <p>If any part of these Terms is found unenforceable, the rest remains in effect. Our failure to enforce a provision is not a waiver. You may not transfer these Terms without our consent; we may transfer them as part of a transfer of the Service.</p>
-      </section>
+    <section class="card" id="law" data-i18n-html="t.law">
+      <h2><span class="num">15.</span>Governing law and disputes</h2>
+      <p>These Terms are governed by the laws of Vietnam, without regard to conflict-of-law rules. If you live in another country, you also keep the protection of mandatory consumer laws there. Please contact us first so we can try to resolve any concern informally; if we cannot, disputes will be handled by the competent courts of Vietnam or of your place of residence where the law gives you that right.</p>
+      <p>If any part of these Terms is found unenforceable, the rest remains in effect. Our failure to enforce a provision is not a waiver. You may not transfer these Terms without our consent; we may transfer them as part of a transfer of the Service.</p>
+    </section>
 
-      <section class="card" id="en-changes">
-        <h2><span class="num">16.</span>Changes and contact</h2>
-        <p>We may update these Terms from time to time. We will publish the new version on this page with a new date and, for significant changes, let you know in the app. If you keep using the Service after changes take effect, you accept the updated Terms.</p>
-        <p>Questions about these Terms? Write to <a class="email" href="mailto:forwork.hieunt@gmail.com?subject=Calokra%20terms">forwork.hieunt@gmail.com</a></p>
-      </section>
-    </div>
-
-    <!-- ===================== TIẾNG VIỆT ===================== -->
-    <div data-l="vi" lang="vi">
-      <div class="note"><p><strong>Calokra không phải lời khuyên y tế.</strong> Mục tiêu calo, ước tính dinh dưỡng, điểm sức khoẻ và câu trả lời của Kori chỉ là thông tin chung để hỗ trợ thói quen lành mạnh, không thay thế bác sĩ, chuyên gia dinh dưỡng hay người có chuyên môn.</p></div>
-
-      <section class="card">
-        <h2>Mục lục</h2>
-        <ol class="toc">
-          <li><a href="#vi-accept">Chấp nhận điều khoản</a></li>
-          <li><a href="#vi-medical">Lưu ý về sức khoẻ</a></li>
-          <li><a href="#vi-account">Điều kiện sử dụng và tài khoản</a></li>
-          <li><a href="#vi-plus">Gói đăng ký Calokra Plus</a></li>
-          <li><a href="#vi-ai">Tính năng AI, giới hạn và quảng cáo</a></li>
-          <li><a href="#vi-content">Nội dung của bạn</a></li>
-          <li><a href="#vi-partner">Kết nối người thương</a></li>
-          <li><a href="#vi-use">Quy tắc sử dụng</a></li>
-          <li><a href="#vi-third">Dịch vụ và dữ liệu bên thứ ba</a></li>
-          <li><a href="#vi-ip">Quyền sở hữu trí tuệ</a></li>
-          <li><a href="#vi-end">Tạm ngưng và chấm dứt</a></li>
-          <li><a href="#vi-warranty">Miễn trừ bảo đảm</a></li>
-          <li><a href="#vi-liability">Giới hạn trách nhiệm</a></li>
-          <li><a href="#vi-apple">Điều khoản liên quan đến Apple</a></li>
-          <li><a href="#vi-law">Luật áp dụng và giải quyết tranh chấp</a></li>
-          <li><a href="#vi-changes">Thay đổi và liên hệ</a></li>
-        </ol>
-      </section>
-
-      <section class="card" id="vi-accept">
-        <h2><span class="num">1.</span>Chấp nhận điều khoản</h2>
-        <p>Điều khoản sử dụng này (“Điều khoản”) là thoả thuận giữa bạn và nhà phát triển Calokra (“Calokra”, “chúng tôi”). Khi tải về, truy cập hoặc sử dụng ứng dụng Calokra, các widget và dịch vụ liên quan (gọi chung là “Dịch vụ”), bạn đồng ý với Điều khoản này và <a href="privacy.html">Chính sách quyền riêng tư</a>. Nếu không đồng ý, vui lòng không sử dụng Dịch vụ.</p>
-      </section>
-
-      <section class="card" id="vi-medical">
-        <h2><span class="num">2.</span>Lưu ý về sức khoẻ</h2>
-        <ul>
-          <li>Calokra là công cụ ghi nhật ký và chăm sóc sức khoẻ. Calokra <strong>không phải thiết bị y tế</strong> và không chẩn đoán, điều trị, chữa khỏi hay phòng ngừa bất kỳ bệnh nào.</li>
-          <li>Giá trị calo và dinh dưỡng, ước lượng khẩu phần, nhận diện món qua ảnh, mục tiêu, điểm sức khoẻ, thực đơn và câu trả lời của AI đều là <strong>ước tính</strong> và có thể không chính xác hoặc thiếu sót. Hãy luôn đối chiếu nhãn dinh dưỡng và tự cân nhắc.</li>
-          <li>Hãy hỏi ý kiến chuyên gia y tế trước khi thay đổi chế độ ăn, nhịn ăn hay tập luyện — đặc biệt nếu bạn đang mang thai hoặc cho con bú, dưới 18 tuổi, đang hoặc từng bị rối loạn ăn uống, tiểu đường, bệnh thận, tim mạch hoặc bệnh lý khác, hay đang dùng thuốc.</li>
-          <li>Hãy ngừng dùng tính năng và tìm sự hỗ trợ chuyên môn nếu nó khiến bạn lo âu về ăn uống hay cơ thể. Trong trường hợp khẩn cấp, hãy gọi ngay dịch vụ cấp cứu (115 tại Việt Nam).</li>
-        </ul>
-      </section>
-
-      <section class="card" id="vi-account">
-        <h2><span class="num">3.</span>Điều kiện sử dụng và tài khoản</h2>
-        <ul>
-          <li>Bạn phải từ 13 tuổi trở lên để dùng Calokra. Nếu bạn dưới 18 tuổi, hoặc chưa đủ tuổi thành niên theo luật nơi bạn sống, bạn chỉ được dùng khi có sự cho phép và theo dõi của cha mẹ hoặc người giám hộ.</li>
-          <li>Một số tính năng cần tài khoản, tạo bằng email và mật khẩu, Đăng nhập bằng Apple hoặc Google. Hãy cung cấp thông tin chính xác, giữ mật khẩu an toàn và báo cho chúng tôi nếu nghi ngờ có truy cập trái phép. Bạn chịu trách nhiệm về hoạt động trên tài khoản của mình.</li>
-          <li>Bạn có thể xoá tài khoản bất cứ lúc nào trong <em>Hồ sơ ▸ Tài khoản ▸ Xóa tài khoản</em>. Xoá tài khoản không tự huỷ gói đăng ký trên App Store — xem mục 4.</li>
-        </ul>
-      </section>
-
-      <section class="card" id="vi-plus">
-        <h2><span class="num">4.</span>Gói đăng ký Calokra Plus</h2>
-        <ul>
-          <li>Calokra được tải về miễn phí. <strong>Calokra Plus</strong> là gói đăng ký tự gia hạn, không bắt buộc, giúp mở khoá thêm tính năng và giới hạn hằng ngày cao hơn. Các gói, giá và quyền lợi được hiển thị trong app trước khi bạn mua và có thể khác nhau theo quốc gia.</li>
-          <li>Tiền được trừ vào Apple ID khi bạn xác nhận mua. <strong>Gói sẽ tự động gia hạn</strong> với cùng thời hạn và giá, trừ khi bạn tắt tự gia hạn ít nhất 24 giờ trước khi kỳ hiện tại kết thúc. Phí gia hạn được tính trong vòng 24 giờ trước khi kỳ hiện tại kết thúc.</li>
-          <li>Bạn có thể quản lý hoặc huỷ gói trong <em>Cài đặt ▸ [tên bạn] ▸ Đăng ký</em> trên iPhone, hoặc qua <em>Quản lý đăng ký</em> trong app. Huỷ gói sẽ dừng các lần gia hạn sau; bạn vẫn dùng Plus đến hết kỳ đã thanh toán.</li>
-          <li>Nếu có dùng thử miễn phí hoặc ưu đãi giới thiệu, phần chưa dùng sẽ mất khi bạn mua gói. Nếu không huỷ ít nhất 24 giờ trước khi hết thời gian dùng thử, gói sẽ chuyển sang trả phí.</li>
-          <li>Giao dịch do Apple xử lý và tuân theo điều khoản của Apple. Việc hoàn tiền do Apple giải quyết tại <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>; chúng tôi không thể tự hoàn tiền cho giao dịch trên App Store.</li>
-          <li>Dùng <em>Khôi phục giao dịch</em> để mở Plus trên thiết bị mới hoặc sau khi cài lại app. Nếu thay đổi giá, chúng tôi sẽ thông báo theo quy định của Apple và pháp luật hiện hành.</li>
-        </ul>
-      </section>
-
-      <section class="card" id="vi-ai">
-        <h2><span class="num">5.</span>Tính năng AI, giới hạn và quảng cáo</h2>
-        <ul>
-          <li>Kori, nhận diện món online, tư vấn món, thực đơn và tổng kết dùng AI tạo sinh. Nội dung được tạo tự động, có thể sai và không phản ánh quan điểm của chúng tôi. Hãy xem lại trước khi dựa vào, và kiểm tra các bữa AI thêm vào nhật ký.</li>
-          <li>Tính năng AI có giới hạn hằng ngày tuỳ theo gói (Free hoặc Plus). Giới hạn giúp Dịch vụ công bằng và bền vững, có thể thay đổi; giới hạn hiện tại được hiển thị trong app.</li>
-          <li>Trên gói Free, bạn có thể xem quảng cáo có thưởng (không bắt buộc) để nhận thêm lượt dùng. Phần thưởng không có giá trị quy đổi thành tiền và không chuyển nhượng được.</li>
-          <li>Không dùng tính năng AI để xin chẩn đoán y khoa, tạo nội dung gây hại, hoặc cố trích xuất prompt hay mô hình bên dưới.</li>
-        </ul>
-      </section>
-
-      <section class="card" id="vi-content">
-        <h2><span class="num">6.</span>Nội dung của bạn</h2>
-        <p>Bạn vẫn sở hữu các mục nhật ký, ảnh, tin nhắn và nội dung khác bạn thêm vào (“Nội dung của bạn”). Bạn cấp cho chúng tôi quyền sử dụng có giới hạn, toàn cầu, không độc quyền, miễn phí để lưu trữ, xử lý, hiển thị và truyền tải Nội dung của bạn, chỉ trong phạm vi cần thiết để vận hành, bảo mật và cải thiện Dịch vụ cho bạn và như mô tả trong Chính sách quyền riêng tư. Quyền này chấm dứt khi bạn xoá Nội dung hoặc tài khoản, trừ các bản sao được giữ trong thời hạn nêu tại Chính sách quyền riêng tư.</p>
-        <p>Bạn chịu trách nhiệm về Nội dung của mình và cam kết có quyền tải lên. Không tải ảnh người khác khi chưa được họ cho phép.</p>
-      </section>
-
-      <section class="card" id="vi-partner">
-        <h2><span class="num">7.</span>Kết nối người thương</h2>
-        <p>Tính năng kết nối cho phép hai tài khoản chia sẻ thông tin được chọn, thả cảm xúc và gửi lời nhắc. Chỉ kết nối với người bạn tin tưởng, cân nhắc kỹ những gì chia sẻ và hãy cư xử tử tế. Bạn có thể thay đổi mục chia sẻ hoặc huỷ kết nối bất cứ lúc nào. Chúng tôi không chịu trách nhiệm về việc người được kết nối làm gì với thông tin bạn chọn chia sẻ.</p>
-      </section>
-
-      <section class="card" id="vi-use">
-        <h2><span class="num">8.</span>Quy tắc sử dụng</h2>
-        <p>Bạn đồng ý không:</p>
-        <ul>
-          <li>vi phạm pháp luật hoặc dùng Dịch vụ để quấy rối, đe doạ hay gây hại cho người khác;</li>
-          <li>tải lên nội dung trái pháp luật, khiêu dâm, bạo lực, thù ghét hoặc xâm phạm quyền của người khác;</li>
-          <li>truy cập tài khoản hay dữ liệu của người khác khi không được phép;</li>
-          <li>dịch ngược, thu thập dữ liệu tự động, gây quá tải hoặc can thiệp vào Dịch vụ, vượt qua giới hạn hay biện pháp bảo mật, hoặc dùng bot và công cụ tự động để truy cập;</li>
-          <li>bán lại, cho thuê hoặc khai thác thương mại Dịch vụ hay nội dung của Dịch vụ khi chưa có sự đồng ý bằng văn bản của chúng tôi.</li>
-        </ul>
-      </section>
-
-      <section class="card" id="vi-third">
-        <h2><span class="num">9.</span>Dịch vụ và dữ liệu bên thứ ba</h2>
-        <p>Dịch vụ hoạt động cùng các dịch vụ bên thứ ba như Apple Health, Đăng nhập bằng Apple, Đăng nhập Google, Google AdMob và Google Gemini. Việc bạn dùng các dịch vụ này tuân theo điều khoản và chính sách quyền riêng tư của họ. Một phần dữ liệu sản phẩm lấy từ <a href="https://world.openfoodfacts.org" target="_blank" rel="noopener">Open Food Facts</a> theo giấy phép Open Database License; dữ liệu món ăn từ bên thứ ba được cung cấp nguyên trạng và có thể có sai sót. Liên kết tới trang web bên ngoài chỉ để tiện tham khảo và chúng tôi không chịu trách nhiệm về nội dung của chúng.</p>
-      </section>
-
-      <section class="card" id="vi-ip">
-        <h2><span class="num">10.</span>Quyền sở hữu trí tuệ</h2>
-        <p>Dịch vụ — gồm ứng dụng, thiết kế, nhân vật Kori, logo, cơ sở dữ liệu món ăn do chúng tôi biên soạn, văn bản và phần mềm — thuộc sở hữu của chúng tôi hoặc bên cấp phép và được pháp luật bảo hộ. Chúng tôi cấp cho bạn quyền cá nhân, không độc quyền, không chuyển nhượng và có thể thu hồi để dùng app trên thiết bị Apple bạn sở hữu hoặc kiểm soát, cho mục đích cá nhân phi thương mại, theo Điều khoản này. Góp ý bạn gửi có thể được chúng tôi tự do sử dụng để cải thiện Calokra.</p>
-      </section>
-
-      <section class="card" id="vi-end">
-        <h2><span class="num">11.</span>Tạm ngưng và chấm dứt</h2>
-        <p>Bạn có thể ngừng dùng Dịch vụ bất cứ lúc nào. Chúng tôi có thể tạm ngưng hoặc chấm dứt quyền truy cập, hay gỡ nội dung, nếu bạn vi phạm nghiêm trọng hoặc lặp lại Điều khoản, khi pháp luật yêu cầu, hoặc để bảo vệ người dùng và Dịch vụ. Khi hợp lý, chúng tôi sẽ báo trước. Chúng tôi cũng có thể thay đổi, bổ sung hoặc ngừng tính năng; nếu ngừng hẳn một tính năng trả phí, chúng tôi sẽ thông báo trước trong thời gian hợp lý. Các mục có bản chất cần tiếp tục hiệu lực (như mục 6, 10, 12, 13 và 15) vẫn có hiệu lực sau khi chấm dứt.</p>
-      </section>
-
-      <section class="card" id="vi-warranty">
-        <h2><span class="num">12.</span>Miễn trừ bảo đảm</h2>
-        <p>Trong phạm vi tối đa pháp luật cho phép, Dịch vụ được cung cấp <strong>“nguyên trạng”</strong> và <strong>“tuỳ theo khả năng sẵn có”</strong>, không kèm bất kỳ bảo đảm nào, dù rõ ràng hay ngụ ý, bao gồm sự phù hợp cho một mục đích cụ thể, độ chính xác của thông tin dinh dưỡng hay sức khoẻ, và việc hoạt động liên tục, không lỗi.</p>
-        <p>Không điều nào trong Điều khoản này hạn chế các quyền của bạn với tư cách người tiêu dùng mà pháp luật nơi bạn sống không cho phép hạn chế bằng hợp đồng.</p>
-      </section>
-
-      <section class="card" id="vi-liability">
-        <h2><span class="num">13.</span>Giới hạn trách nhiệm</h2>
-        <p>Trong phạm vi tối đa pháp luật cho phép, chúng tôi không chịu trách nhiệm về thiệt hại gián tiếp, ngẫu nhiên, đặc biệt, hệ quả hay mang tính trừng phạt, về mất dữ liệu, lợi nhuận hay uy tín, hoặc về bất kỳ kết quả sức khoẻ nào phát sinh từ quyết định bạn đưa ra dựa trên Dịch vụ. Tổng trách nhiệm của chúng tôi cho mọi khiếu nại liên quan đến Dịch vụ không vượt quá số tiền lớn hơn giữa khoản bạn đã trả cho Calokra Plus trong 12 tháng trước khiếu nại hoặc 50 USD.</p>
-        <p>Các giới hạn này không áp dụng với trách nhiệm về tử vong hay thương tích do lỗi bất cẩn của chúng tôi, hành vi gian lận, hoặc các trường hợp khác mà pháp luật không cho phép giới hạn.</p>
-      </section>
-
-      <section class="card" id="vi-apple">
-        <h2><span class="num">14.</span>Điều khoản liên quan đến Apple</h2>
-        <p>Nếu bạn tải Calokra từ App Store, bạn cũng đồng ý rằng:</p>
-        <ul>
-          <li>Điều khoản này là giữa bạn và chúng tôi, không phải Apple, và chúng tôi — không phải Apple — chịu trách nhiệm duy nhất về app và nội dung của app;</li>
-          <li>Apple không có nghĩa vụ bảo trì hay hỗ trợ app;</li>
-          <li>nếu app không đáp ứng bảo đảm hiện hành, bạn có thể báo cho Apple và Apple sẽ hoàn lại giá mua (nếu có); trong phạm vi tối đa pháp luật cho phép, Apple không có nghĩa vụ bảo đảm nào khác đối với app;</li>
-          <li>Apple không chịu trách nhiệm giải quyết các khiếu nại của bạn hay bên thứ ba liên quan đến app, bao gồm khiếu nại về trách nhiệm sản phẩm, việc app không đáp ứng yêu cầu pháp lý, bảo vệ người tiêu dùng, quyền riêng tư hay xâm phạm quyền sở hữu trí tuệ;</li>
-          <li>bạn cam đoan không ở quốc gia bị Chính phủ Hoa Kỳ cấm vận hoặc bị liệt vào danh sách “hỗ trợ khủng bố”, và không có tên trong danh sách bị cấm hay hạn chế của Chính phủ Hoa Kỳ;</li>
-          <li>bạn phải tuân thủ điều khoản của bên thứ ba khi dùng app, và việc sử dụng cũng tuân theo Quy tắc sử dụng trong <a href="https://www.apple.com/legal/internet-services/itunes/" target="_blank" rel="noopener">Điều khoản Dịch vụ Phương tiện của Apple</a>;</li>
-          <li>Apple và các công ty con là bên thụ hưởng thứ ba của Điều khoản này và, khi bạn chấp nhận, Apple có quyền yêu cầu bạn thực hiện Điều khoản.</li>
-        </ul>
-      </section>
-
-      <section class="card" id="vi-law">
-        <h2><span class="num">15.</span>Luật áp dụng và giải quyết tranh chấp</h2>
-        <p>Điều khoản này được điều chỉnh bởi pháp luật Việt Nam, không xét đến quy tắc xung đột pháp luật. Nếu bạn sống ở quốc gia khác, bạn vẫn được hưởng sự bảo vệ của các luật bắt buộc về bảo vệ người tiêu dùng tại đó. Vui lòng liên hệ chúng tôi trước để cùng giải quyết thiện chí; nếu không thành, tranh chấp sẽ do toà án có thẩm quyền tại Việt Nam hoặc tại nơi bạn cư trú (khi pháp luật cho bạn quyền đó) giải quyết.</p>
-        <p>Nếu một phần của Điều khoản bị xem là không thể thi hành, các phần còn lại vẫn có hiệu lực. Việc chúng tôi chưa thực thi một điều khoản không có nghĩa là từ bỏ điều khoản đó. Bạn không được chuyển giao Điều khoản này khi chưa có sự đồng ý của chúng tôi; chúng tôi có thể chuyển giao khi chuyển nhượng Dịch vụ.</p>
-      </section>
-
-      <section class="card" id="vi-changes">
-        <h2><span class="num">16.</span>Thay đổi và liên hệ</h2>
-        <p>Chúng tôi có thể cập nhật Điều khoản này theo thời gian và sẽ đăng phiên bản mới tại trang này kèm ngày cập nhật; với thay đổi quan trọng, chúng tôi sẽ thông báo trong app. Nếu bạn tiếp tục dùng Dịch vụ sau khi thay đổi có hiệu lực, nghĩa là bạn chấp nhận Điều khoản đã cập nhật.</p>
-        <p>Có câu hỏi về Điều khoản? Hãy viết cho <a class="email" href="mailto:forwork.hieunt@gmail.com?subject=Calokra%20terms">forwork.hieunt@gmail.com</a></p>
-        <p>Bản tiếng Anh và tiếng Việt có giá trị như nhau; nếu có khác biệt về cách hiểu, bản tiếng Việt được ưu tiên áp dụng cho người dùng tại Việt Nam.</p>
-      </section>
-    </div>
+    <section class="card" id="changes" data-i18n-html="t.changes">
+      <h2><span class="num">16.</span>Changes and contact</h2>
+      <p>We may update these Terms from time to time. We will publish the new version on this page with a new date and, for significant changes, let you know in the app. If you keep using the Service after changes take effect, you accept the updated Terms.</p>
+      <p>These Terms are available in several languages. If the versions differ, the English version prevails unless the law where you live requires otherwise.</p>
+      <p>Questions about these Terms? Write to <a class="email" href="mailto:forwork.hieunt@gmail.com?subject=Calokra%20terms">forwork.hieunt@gmail.com</a></p>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
-      <p><span data-l="en">Last updated: December 19, 2026</span><span data-l="vi">Cập nhật lần cuối: 19 tháng 12, 2026</span></p>
+      <p><span data-i18n="footer.updated">Last updated</span>: <time data-date="2026-12-19" datetime="2026-12-19">December 19, 2026</time></p>
       <p>© 2026 Calokra</p>
     </div>
   </footer>

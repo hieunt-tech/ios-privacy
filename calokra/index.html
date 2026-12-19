@@ -10,20 +10,20 @@
   <link rel="icon" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/icon.png">
   <link rel="stylesheet" href="assets/style.css">
-  <script>try{var q=new URLSearchParams(location.search).get("lang")||(location.hash.match(/^#(en|vi)-/)||[])[1]||localStorage.getItem("calokra.lang")||((navigator.languages||[])[0]||navigator.language||"");if(/^vi/i.test(q))document.documentElement.dataset.lang="vi"}catch(e){}</script>
+  <script>(function(){try{var q=new URLSearchParams(location.search).get("lang")||localStorage.getItem("calokra.lang")||((navigator.languages||[])[0]||navigator.language||"en");var b=String(q).toLowerCase().split(/[-_]/)[0];if(/^(vi|de|es|fr|ja|nl|pt)$/.test(b)){var r=document.documentElement;r.classList.add("i18n-pending");setTimeout(function(){r.classList.remove("i18n-pending")},2500)}}catch(e){}})();</script>
 </head>
-<body data-title-en="Calokra" data-title-vi="Calokra">
+<body>
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="./" aria-current="page"><img src="assets/icon.png" alt="">Calokra</a>
       <nav class="nav">
-        <a href="privacy.html"><span data-l="en">Privacy</span><span data-l="vi">Quyền riêng tư</span></a>
-        <a href="terms.html"><span data-l="en">Terms</span><span data-l="vi">Điều khoản</span></a>
+        <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+        <a href="terms.html" data-i18n="nav.terms">Terms</a>
       </nav>
-      <div class="lang-switch" role="group" aria-label="Language / Ngôn ngữ">
-        <button type="button" data-set="en" lang="en" aria-pressed="true">EN</button>
-        <button type="button" data-set="vi" lang="vi" aria-pressed="false">VI</button>
-      </div>
+      <label class="lang">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <select id="lang" aria-label="Language" data-i18n-aria="lang.label"></select>
+      </label>
     </div>
   </header>
 
@@ -31,22 +31,19 @@
     <section class="hero">
       <img class="app-icon" src="assets/icon.png" alt="">
       <h1 style="margin-top:20px">Calokra</h1>
-      <p class="lead" data-l="en">A calorie and nutrition journal for iPhone, with Kori, your AI coach.</p>
-      <p class="lead" data-l="vi">Nhật ký calo và dinh dưỡng trên iPhone, cùng Kori — huấn luyện viên AI của bạn.</p>
+      <p class="lead" data-i18n="home.lead">A calorie and nutrition journal for iPhone, with Kori, your AI coach.</p>
     </section>
 
     <div class="links">
       <a class="card link-card" href="privacy.html">
         <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
-        <h2><span data-l="en">Privacy Policy</span><span data-l="vi">Chính sách quyền riêng tư</span></h2>
-        <p data-l="en">What Calokra collects, why, and the choices you have.</p>
-        <p data-l="vi">Calokra thu thập dữ liệu gì, vì sao, và các lựa chọn của bạn.</p>
+        <h2 data-i18n="p.title">Privacy Policy</h2>
+        <p data-i18n="home.privacy.d">What Calokra collects, why, and the choices you have.</p>
       </a>
       <a class="card link-card" href="terms.html">
         <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/></svg></span>
-        <h2><span data-l="en">Terms of Use</span><span data-l="vi">Điều khoản sử dụng</span></h2>
-        <p data-l="en">The rules for using Calokra and Calokra Plus.</p>
-        <p data-l="vi">Quy định khi sử dụng Calokra và Calokra Plus.</p>
+        <h2 data-i18n="t.title">Terms of Use</h2>
+        <p data-i18n="home.terms.d">The rules for using Calokra and Calokra Plus.</p>
       </a>
     </div>
   </main>

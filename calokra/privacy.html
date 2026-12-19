@@ -10,436 +10,246 @@
   <link rel="icon" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/icon.png">
   <link rel="stylesheet" href="assets/style.css">
-  <script>try{var q=new URLSearchParams(location.search).get("lang")||(location.hash.match(/^#(en|vi)-/)||[])[1]||localStorage.getItem("calokra.lang")||((navigator.languages||[])[0]||navigator.language||"");if(/^vi/i.test(q))document.documentElement.dataset.lang="vi"}catch(e){}</script>
+  <script>(function(){try{var q=new URLSearchParams(location.search).get("lang")||localStorage.getItem("calokra.lang")||((navigator.languages||[])[0]||navigator.language||"en");var b=String(q).toLowerCase().split(/[-_]/)[0];if(/^(vi|de|es|fr|ja|nl|pt)$/.test(b)){var r=document.documentElement;r.classList.add("i18n-pending");setTimeout(function(){r.classList.remove("i18n-pending")},2500)}}catch(e){}})();</script>
 </head>
-<body data-title-en="Privacy Policy · Calokra" data-title-vi="Chính sách quyền riêng tư · Calokra">
+<body data-title="p.title">
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="./"><img src="assets/icon.png" alt="">Calokra</a>
       <nav class="nav">
-        <a href="privacy.html" aria-current="page"><span data-l="en">Privacy</span><span data-l="vi">Quyền riêng tư</span></a>
-        <a href="terms.html"><span data-l="en">Terms</span><span data-l="vi">Điều khoản</span></a>
+        <a href="privacy.html" aria-current="page" data-i18n="nav.privacy">Privacy</a>
+        <a href="terms.html" data-i18n="nav.terms">Terms</a>
       </nav>
-      <div class="lang-switch" role="group" aria-label="Language / Ngôn ngữ">
-        <button type="button" data-set="en" lang="en" aria-pressed="true">EN</button>
-        <button type="button" data-set="vi" lang="vi" aria-pressed="false">VI</button>
-      </div>
+      <label class="lang">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <select id="lang" aria-label="Language" data-i18n-aria="lang.label"></select>
+      </label>
     </div>
   </header>
 
   <main class="wrap">
     <section class="hero">
-      <img class="app-icon" src="assets/icon.png" alt="Calokra">
-      <p class="eyebrow"><span data-l="en">Privacy Policy</span><span data-l="vi">Chính sách quyền riêng tư</span></p>
-      <h1 data-l="en">Your journal, handled with care.</h1>
-      <h1 data-l="vi">Nhật ký của bạn, được giữ gìn cẩn thận.</h1>
-      <p class="lead" data-l="en">This policy explains what information Calokra collects, why we use it, who helps us process it, and the choices you have.</p>
-      <p class="lead" data-l="vi">Chính sách này giải thích Calokra thu thập thông tin gì, dùng để làm gì, ai cùng xử lý và bạn có những lựa chọn nào.</p>
+      <picture>
+        <source srcset="assets/icon-scan-dark.png" media="(prefers-color-scheme: dark)">
+        <img class="app-icon" src="assets/icon-scan.png" alt="Calokra">
+      </picture>
+      <p class="eyebrow" data-i18n="p.title">Privacy Policy</p>
+      <h1 data-i18n="p.hero">Your journal, handled with care.</h1>
+      <p class="lead" data-i18n="p.lead">This policy explains what information Calokra collects, why we use it, who helps us process it, and the choices you have.</p>
     </section>
 
     <ul class="highlights">
       <li>
         <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg></span>
-        <span data-l="en">We never sell your data</span><span data-l="vi">Không bán dữ liệu</span>
+        <span data-i18n="p.h.sell">We never sell your data</span>
       </li>
       <li>
         <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span>
-        <span data-l="en">Health data never used for ads</span><span data-l="vi">Dữ liệu sức khoẻ không dùng cho quảng cáo</span>
+        <span data-i18n="p.h.health">Health data never used for ads</span>
       </li>
       <li>
         <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
-        <span data-l="en">Encrypted in transit</span><span data-l="vi">Mã hoá khi truyền</span>
+        <span data-i18n="p.h.encrypt">Encrypted in transit</span>
       </li>
       <li>
         <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></span>
-        <span data-l="en">Delete your account in the app</span><span data-l="vi">Xoá tài khoản ngay trong app</span>
+        <span data-i18n="p.h.delete">Delete your account in the app</span>
       </li>
     </ul>
 
-    <!-- ===================== ENGLISH ===================== -->
-    <div data-l="en" lang="en">
-      <section class="card">
-        <h2>Contents</h2>
-        <ol class="toc">
-          <li><a href="#en-who">Who we are</a></li>
-          <li><a href="#en-provide">Information you provide</a></li>
-          <li><a href="#en-auto">Information collected automatically</a></li>
-          <li><a href="#en-device">What stays on your iPhone</a></li>
-          <li><a href="#en-use">How we use information</a></li>
-          <li><a href="#en-health">Apple Health</a></li>
-          <li><a href="#en-ai">AI features and Kori</a></li>
-          <li><a href="#en-share">Who we share it with</a></li>
-          <li><a href="#en-ads">Advertising</a></li>
-          <li><a href="#en-perm">Permissions</a></li>
-          <li><a href="#en-keep">How long we keep it</a></li>
-          <li><a href="#en-security">Security</a></li>
-          <li><a href="#en-rights">Your choices and rights</a></li>
-          <li><a href="#en-transfer">International transfers</a></li>
-          <li><a href="#en-kids">Children</a></li>
-          <li><a href="#en-changes">Changes and contact</a></li>
-        </ol>
-      </section>
+    <section class="card">
+      <h2 data-i18n="toc">Contents</h2>
+      <ol class="toc" data-i18n-html="p.toc">
+        <li><a href="#who">Who we are</a></li>
+        <li><a href="#provide">Information you provide</a></li>
+        <li><a href="#auto">Information collected automatically</a></li>
+        <li><a href="#device">What stays on your iPhone</a></li>
+        <li><a href="#use">How we use information</a></li>
+        <li><a href="#health">Apple Health</a></li>
+        <li><a href="#ai">AI features and Kori</a></li>
+        <li><a href="#share">Who we share it with</a></li>
+        <li><a href="#ads">Advertising</a></li>
+        <li><a href="#perm">Permissions</a></li>
+        <li><a href="#keep">How long we keep it</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#rights">Your choices and rights</a></li>
+        <li><a href="#transfer">International transfers</a></li>
+        <li><a href="#kids">Children</a></li>
+        <li><a href="#changes">Changes and contact</a></li>
+      </ol>
+    </section>
 
-      <section class="card" id="en-who">
-        <h2><span class="num">1.</span>Who we are</h2>
-        <p>Calokra (“Calokra”, “we”, “us”) is a calorie, nutrition, water, fasting and weight journal for iPhone, developed and operated by an independent developer. This policy covers the Calokra iOS app, its widgets and the Calokra servers that power accounts, sync and AI features. We are the controller of the personal data described here.</p>
-        <p>You can use Calokra’s journal on your iPhone without an account. Signing in is only needed for features that work through our servers, such as sync, Kori the AI coach, online AI food recognition, partner connection and Calokra Plus on your account.</p>
-      </section>
+    <section class="card" id="who" data-i18n-html="p.who">
+      <h2><span class="num">1.</span>Who we are</h2>
+      <p>Calokra (“Calokra”, “we”, “us”) is a calorie, nutrition, water, fasting and weight journal for iPhone, developed and operated by an independent developer. This policy covers the Calokra iOS app, its widgets and the Calokra servers that power accounts, sync and AI features. We are the controller of the personal data described here.</p>
+      <p>You can use Calokra’s journal on your iPhone without an account. Signing in is only needed for features that work through our servers, such as sync, Kori the AI coach, online AI food recognition, partner connection and Calokra Plus on your account.</p>
+    </section>
 
-      <section class="card" id="en-provide">
-        <h2><span class="num">2.</span>Information you provide</h2>
-        <ul>
-          <li><strong>Account.</strong> Your email address and password (we store only a salted hash, never the password itself), or the identifier and email Apple or Google share with us when you choose Sign in with Apple or Google. If you use Hide My Email, we receive only the relay address. Optionally, a display name.</li>
-          <li><strong>Profile and goals.</strong> Information you enter to calculate your targets, such as sex, date of birth or age, height, current and target weight, activity level, diet preferences, ingredients to avoid and nutrition goals.</li>
-          <li><strong>Journal.</strong> Meals and foods, portions, calories and nutrients, water, fasting sessions, activities, weight entries and any progress photos you attach to a weight entry, favourites, reminders and meal plans.</li>
-          <li><strong>Photos and voice.</strong> Meal photos you take or choose, and the words you dictate when logging a meal. See section 4 for what is processed on your device and section 7 for online AI.</li>
-          <li><strong>Messages to Kori.</strong> Questions and messages you send to the AI coach, and short notes Kori keeps about your preferences (for example “prefers vegetarian meals”) so its answers stay relevant.</li>
-          <li><strong>Partner connection.</strong> If you connect with a partner, the invite code, the sharing categories you turn on, and the reactions and reminders you send each other.</li>
-          <li><strong>Support.</strong> Anything you include when you email us.</li>
-        </ul>
-      </section>
+    <section class="card" id="provide" data-i18n-html="p.provide">
+      <h2><span class="num">2.</span>Information you provide</h2>
+      <ul>
+        <li><strong>Account.</strong> Your email address and password (we store only a salted hash, never the password itself), or the identifier and email Apple or Google share with us when you choose Sign in with Apple or Google. If you use Hide My Email, we receive only the relay address. Optionally, a display name.</li>
+        <li><strong>Profile and goals.</strong> Information you enter to calculate your targets, such as sex, date of birth or age, height, current and target weight, activity level, diet preferences, ingredients to avoid and nutrition goals.</li>
+        <li><strong>Journal.</strong> Meals and foods, portions, calories and nutrients, water, fasting sessions, activities, weight entries and any progress photos you attach to a weight entry, favourites, reminders and meal plans.</li>
+        <li><strong>Photos and voice.</strong> Meal photos you take or choose, and the words you dictate when logging a meal. See section 4 for what is processed on your device and section 7 for online AI.</li>
+        <li><strong>Messages to Kori.</strong> Questions and messages you send to the AI coach, and short notes Kori keeps about your preferences (for example “prefers vegetarian meals”) so its answers stay relevant.</li>
+        <li><strong>Partner connection.</strong> If you connect with a partner, the invite code, the sharing categories you turn on, and the reactions and reminders you send each other.</li>
+        <li><strong>Support.</strong> Anything you include when you email us.</li>
+      </ul>
+    </section>
 
-      <section class="card" id="en-auto">
-        <h2><span class="num">3.</span>Information collected automatically</h2>
-        <ul>
-          <li><strong>Device and app information.</strong> App version, iOS version, device model, language, region and time zone, used to run the service and fix problems.</li>
-          <li><strong>Security and service logs.</strong> Sign-in events, IP address and request metadata, used to keep accounts secure, apply rate limits and prevent abuse. These logs never contain your password or tokens.</li>
-          <li><strong>Usage analytics.</strong> Through Google Firebase Analytics we measure how the app is used — for example screen views, app opens and taps on the Calokra Plus offer. Firebase Remote Config lets us adjust app settings and test variations, and Firebase App Check helps confirm that requests come from the genuine app.</li>
-          <li><strong>Purchases.</strong> When you subscribe to Calokra Plus, Apple sends us signed transaction information (product, dates, renewal status) so we can unlock Plus on your account. We never receive your payment card details.</li>
-          <li><strong>Notifications.</strong> If you allow notifications, a push token from Apple so we can deliver reminders, partner activity and weekly summaries.</li>
-        </ul>
-      </section>
+    <section class="card" id="auto" data-i18n-html="p.auto">
+      <h2><span class="num">3.</span>Information collected automatically</h2>
+      <ul>
+        <li><strong>Device and app information.</strong> App version, iOS version, device model, language, region and time zone, used to run the service and fix problems.</li>
+        <li><strong>Security and service logs.</strong> Sign-in events, IP address and request metadata, used to keep accounts secure, apply rate limits and prevent abuse. These logs never contain your password or tokens.</li>
+        <li><strong>Usage analytics.</strong> Through Google Firebase Analytics we measure how the app is used — for example screen views, app opens and taps on the Calokra Plus offer. Firebase Remote Config lets us adjust app settings and test variations, and Firebase App Check helps confirm that requests come from the genuine app.</li>
+        <li><strong>Purchases.</strong> When you subscribe to Calokra Plus, Apple sends us signed transaction information (product, dates, renewal status) so we can unlock Plus on your account. We never receive your payment card details.</li>
+        <li><strong>Notifications.</strong> If you allow notifications, a push token from Apple so we can deliver reminders, partner activity and weekly summaries.</li>
+      </ul>
+    </section>
 
-      <section class="card" id="en-device">
-        <h2><span class="num">4.</span>What stays on your iPhone</h2>
-        <ul>
-          <li><strong>Voice.</strong> Speech is turned into text on your iPhone using Apple’s on-device speech recognition, or an optional speech model that is downloaded once to your device. Audio recordings are not sent to Calokra.</li>
-          <li><strong>Camera and barcodes.</strong> The camera preview and on-device food recognition run locally. When you scan a barcode, only the product number is sent to Open Food Facts to look up the product.</li>
-          <li><strong>Local journal.</strong> Your journal is stored in the app’s private storage. If you are not signed in, it stays only on your device. You can export it as CSV or delete it at any time in <em>Profile ▸ Your data</em>.</li>
-        </ul>
-      </section>
+    <section class="card" id="device" data-i18n-html="p.device">
+      <h2><span class="num">4.</span>What stays on your iPhone</h2>
+      <ul>
+        <li><strong>Voice.</strong> Speech is turned into text on your iPhone using Apple’s on-device speech recognition, or an optional speech model that is downloaded once to your device. Audio recordings are not sent to Calokra.</li>
+        <li><strong>Camera and barcodes.</strong> The camera preview and on-device food recognition run locally. When you scan a barcode, only the product number is sent to Open Food Facts to look up the product.</li>
+        <li><strong>Local journal.</strong> Your journal is stored in the app’s private storage. If you are not signed in, it stays only on your device. You can export it as CSV or delete it at any time in <em>Profile ▸ Privacy</em>.</li>
+      </ul>
+    </section>
 
-      <section class="card" id="en-use">
-        <h2><span class="num">5.</span>How we use information</h2>
-        <ul>
-          <li>To provide Calokra: keep your journal, calculate calorie and nutrient targets, show trends and health scores, and sync your data between your devices.</li>
-          <li>To provide AI features you choose to use, such as recognising food in photos, answering Kori questions, meal suggestions and weekly summaries.</li>
-          <li>To manage your account, verify your email, reset passwords and send service emails such as verification codes.</li>
-          <li>To provide Calokra Plus and enforce the daily limits of the Free and Plus plans.</li>
-          <li>To send notifications you have turned on.</li>
-          <li>To keep Calokra secure, prevent fraud and abuse, and comply with the law.</li>
-          <li>To understand, in aggregate, how the app is used and improve it.</li>
-        </ul>
-        <p>Where data-protection laws such as the GDPR or Vietnam’s Decree 13/2023/ND-CP apply, we rely on: performing our contract with you (providing the features you use); your consent (for example Apple Health access, notifications, sending meal photos to online AI, and personalised ads where required) — which you can withdraw at any time; our legitimate interests (security, preventing abuse, improving the app); and legal obligations.</p>
-        <p>We do <strong>not</strong> sell your personal data, and we do not use your journal or health data to build advertising profiles.</p>
-      </section>
+    <section class="card" id="use" data-i18n-html="p.use">
+      <h2><span class="num">5.</span>How we use information</h2>
+      <ul>
+        <li>To provide Calokra: keep your journal, calculate calorie and nutrient targets, show trends and health scores, and sync your data between your devices.</li>
+        <li>To provide AI features you choose to use, such as recognising food in photos, answering Kori questions, meal suggestions and weekly summaries.</li>
+        <li>To manage your account, verify your email, reset passwords and send service emails such as verification codes.</li>
+        <li>To provide Calokra Plus and enforce the daily limits of the Free and Plus plans.</li>
+        <li>To send notifications you have turned on.</li>
+        <li>To keep Calokra secure, prevent fraud and abuse, and comply with the law.</li>
+        <li>To understand, in aggregate, how the app is used and improve it.</li>
+      </ul>
+      <p>Where data-protection laws such as the GDPR or Vietnam’s Decree 13/2023/ND-CP apply, we rely on: performing our contract with you (providing the features you use); your consent (for example Apple Health access, notifications, sending meal photos to online AI, and personalised ads where required) — which you can withdraw at any time; our legitimate interests (security, preventing abuse, improving the app); and legal obligations.</p>
+      <p>We do <strong>not</strong> sell your personal data, and we do not use your journal or health data to build advertising profiles.</p>
+    </section>
 
-      <section class="card" id="en-health">
-        <h2><span class="num">6.</span>Apple Health</h2>
-        <p>With your permission, Calokra can <strong>read</strong> workouts, active energy, steps and weight from Apple Health, and <strong>write</strong> the calories, nutrients, water and weight you choose. You decide exactly which types are shared, and you can change this at any time in the Health app or iOS Settings.</p>
-        <ul>
-          <li>Workouts and weight imported from Apple Health become entries in your Calokra journal and, if you are signed in, sync to your account like other journal entries so they can appear in your trends and in Kori’s context.</li>
-          <li>We never use information from Apple Health for advertising, marketing or data mining, never sell it, and never share it with third parties except service providers that help us run Calokra under the terms in this policy.</li>
-        </ul>
-      </section>
+    <section class="card" id="health" data-i18n-html="p.health">
+      <h2><span class="num">6.</span>Apple Health</h2>
+      <p>With your permission, Calokra can <strong>read</strong> workouts, active energy, steps and weight from Apple Health, and <strong>write</strong> the calories, nutrients, water and weight you choose. You decide exactly which types are shared, and you can change this at any time in the Health app or iOS Settings.</p>
+      <ul>
+        <li>Workouts and weight imported from Apple Health become entries in your Calokra journal and, if you are signed in, sync to your account like other journal entries so they can appear in your trends and in Kori’s context.</li>
+        <li>We never use information from Apple Health for advertising, marketing or data mining, never sell it, and never share it with third parties except service providers that help us run Calokra under the terms in this policy.</li>
+      </ul>
+    </section>
 
-      <section class="card" id="en-ai">
-        <h2><span class="num">7.</span>AI features and Kori</h2>
-        <p>Some features are powered by generative AI. When you use them, the needed information is sent over an encrypted connection to the Calokra servers and processed with Google’s Gemini API:</p>
-        <ul>
-          <li><strong>Online food recognition:</strong> the meal photo you choose and, if you add one, a description.</li>
-          <li><strong>Kori, food advice and summaries:</strong> your message plus relevant context from your profile and journal — for example your goals, today’s and recent meals, water, activity and weight trend — so answers fit you.</li>
-        </ul>
-        <p>Google processes this data as our service provider under its API terms. We send only what each feature needs and do not include your email address. AI responses can be wrong or incomplete; please read the <a href="terms.html#en-medical">health disclaimer</a> in our Terms of Use.</p>
-      </section>
+    <section class="card" id="ai" data-i18n-html="p.ai">
+      <h2><span class="num">7.</span>AI features and Kori</h2>
+      <p>Some features are powered by generative AI. When you use them, the needed information is sent over an encrypted connection to the Calokra servers and processed with Google’s Gemini API:</p>
+      <ul>
+        <li><strong>Online food recognition:</strong> the meal photo you choose and, if you add one, a description.</li>
+        <li><strong>Kori, food advice and summaries:</strong> your message plus relevant context from your profile and journal — for example your goals, today’s and recent meals, water, activity and weight trend — so answers fit you.</li>
+      </ul>
+      <p>Google processes this data as our service provider under its API terms. We send only what each feature needs and do not include your email address. AI responses can be wrong or incomplete; please read the <a href="terms.html#medical">health disclaimer</a> in our Terms of Use.</p>
+    </section>
 
-      <section class="card" id="en-share">
-        <h2><span class="num">8.</span>Who we share it with</h2>
-        <p>We share personal data only as described here:</p>
-        <ul>
-          <li><strong>Service providers</strong> who process data on our behalf and only for our instructions: cloud hosting and database providers; S3-compatible storage for photos; Google (Firebase Analytics, Remote Config and App Check, Google Sign-In, Gemini API and AdMob); Apple (Sign in with Apple, App Store purchases, push notifications); and an email delivery provider for verification and service emails.</li>
-          <li><strong>Open Food Facts</strong>, which receives only the barcode number you scan.</li>
-          <li><strong>Your partner</strong>, if you connect with one. They see only the categories you turn on — such as status, calories, meals, meal photos, water or fasting — and all of them are off until you enable them. You can change them or disconnect at any time.</li>
-          <li><strong>Legal and safety reasons</strong>, when required by law or a valid legal request, or to protect the rights, safety and security of our users or others.</li>
-          <li><strong>Business changes</strong>, if Calokra is transferred to a new owner, who must continue to protect your data under this policy.</li>
-        </ul>
-      </section>
+    <section class="card" id="share" data-i18n-html="p.share">
+      <h2><span class="num">8.</span>Who we share it with</h2>
+      <p>We share personal data only as described here:</p>
+      <ul>
+        <li><strong>Service providers</strong> who process data on our behalf and only on our instructions: cloud hosting and database providers; S3-compatible storage for photos; Google (Firebase Analytics, Remote Config and App Check, Google Sign-In, Gemini API and AdMob); Apple (Sign in with Apple, App Store purchases, push notifications); and an email delivery provider for verification and service emails.</li>
+        <li><strong>Open Food Facts</strong>, which receives only the barcode number you scan.</li>
+        <li><strong>Your partner</strong>, if you connect with one. They see only the categories you turn on — such as status, calories, meals, meal photos, water or fasting — and all of them are off until you enable them. You can change them or disconnect at any time.</li>
+        <li><strong>Legal and safety reasons</strong>, when required by law or a valid legal request, or to protect the rights, safety and security of our users or others.</li>
+        <li><strong>Business changes</strong>, if Calokra is transferred to a new owner, who must continue to protect your data under this policy.</li>
+      </ul>
+    </section>
 
-      <section class="card" id="en-ads">
-        <h2><span class="num">9.</span>Advertising</h2>
-        <p>Calokra may offer optional rewarded ads — for example to unlock extra Kori questions on the Free plan. These ads are served by Google AdMob, which may collect device and usage information such as your IP address and ad interactions under <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google’s policies</a>.</p>
-        <ul>
-          <li>Calokra does not ask for App Tracking Transparency permission, so the advertising identifier (IDFA) is not available to AdMob through our app.</li>
-          <li>Where required (for example in the EEA, UK and Switzerland), we ask for your consent with Google’s consent form. You can review your choice in <em>Profile ▸ Your data ▸ Ad privacy</em>.</li>
-          <li>No journal, profile or health data is shared with advertising networks.</li>
-        </ul>
-      </section>
+    <section class="card" id="ads" data-i18n-html="p.ads">
+      <h2><span class="num">9.</span>Advertising</h2>
+      <p>Calokra may offer optional rewarded ads — for example to unlock extra Kori questions on the Free plan. These ads are served by Google AdMob, which may collect device and usage information such as your IP address and ad interactions under <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google’s policies</a>.</p>
+      <ul>
+        <li>Calokra does not ask for App Tracking Transparency permission, so the advertising identifier (IDFA) is not available to AdMob through our app.</li>
+        <li>Where required (for example in the EEA, UK and Switzerland), we ask for your consent with Google’s consent form. You can review your choice in <em>Profile ▸ Privacy ▸ Ad privacy options</em>.</li>
+        <li>No journal, profile or health data is shared with advertising networks.</li>
+      </ul>
+    </section>
 
-      <section class="card" id="en-perm">
+    <section class="card" id="perm">
+      <div data-i18n-html="p.perm">
         <h2><span class="num">10.</span>Permissions</h2>
         <p>Calokra asks only when you use a feature that needs it. You can change any choice in iOS Settings.</p>
-        <ul class="rows">
-          <li>
-            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg></span>
-            <div><strong>Camera</strong><span>Take meal photos and scan barcodes on packaging.</span></div>
-          </li>
-          <li>
-            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/></svg></span>
-            <div><strong>Photos</strong><span>Only the photos you pick in the system photo picker. Calokra can’t see the rest of your library.</span></div>
-          </li>
-          <li>
-            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg></span>
-            <div><strong>Microphone and Speech Recognition</strong><span>Turn what you say into text when you log a meal, on your iPhone.</span></div>
-          </li>
-          <li>
-            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span>
-            <div><strong>Apple Health</strong><span>Read and write only the data types you choose (see section 6).</span></div>
-          </li>
-          <li>
-            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span>
-            <div><strong>Notifications</strong><span>Meal and water reminders, fasting timers, partner activity and weekly summaries.</span></div>
-          </li>
-        </ul>
-      </section>
+      </div>
+      <ul class="rows">
+        <li>
+          <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg></span>
+          <div><strong data-i18n="p.perm.cam.t">Camera</strong><span data-i18n="p.perm.cam.d">Take meal photos and scan barcodes on packaging.</span></div>
+        </li>
+        <li>
+          <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/></svg></span>
+          <div><strong data-i18n="p.perm.photos.t">Photos</strong><span data-i18n="p.perm.photos.d">Only the photos you pick in the system photo picker. Calokra can’t see the rest of your library.</span></div>
+        </li>
+        <li>
+          <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg></span>
+          <div><strong data-i18n="p.perm.mic.t">Microphone and Speech Recognition</strong><span data-i18n="p.perm.mic.d">Turn what you say into text when you log a meal, on your iPhone.</span></div>
+        </li>
+        <li>
+          <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span>
+          <div><strong data-i18n="p.perm.health.t">Apple Health</strong><span data-i18n="p.perm.health.d">Read and write only the data types you choose (see section 6).</span></div>
+        </li>
+        <li>
+          <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span>
+          <div><strong data-i18n="p.perm.notif.t">Notifications</strong><span data-i18n="p.perm.notif.d">Meal and water reminders, fasting timers, partner activity and weekly summaries.</span></div>
+        </li>
+      </ul>
+    </section>
 
-      <section class="card" id="en-keep">
-        <h2><span class="num">11.</span>How long we keep it</h2>
-        <ul>
-          <li>We keep your account data for as long as your account is active. Items you delete are removed from sync and from our active systems.</li>
-          <li>When you delete your account, you are signed out on all devices right away and your data is scheduled for permanent deletion <strong>30 days</strong> later. Encrypted backups are overwritten within a further 14 days.</li>
-          <li>Some records are kept longer only where needed — for example security logs and purchase records — and are no longer linked to your account after deletion, unless the law requires otherwise.</li>
-          <li>Data stored only on your iPhone stays there until you delete it in the app or delete the app.</li>
-        </ul>
-      </section>
+    <section class="card" id="keep" data-i18n-html="p.keep">
+      <h2><span class="num">11.</span>How long we keep it</h2>
+      <ul>
+        <li>We keep your account data for as long as your account is active. Items you delete are removed from sync and from our active systems.</li>
+        <li>When you delete your account, you are signed out on all devices right away and your data is scheduled for permanent deletion <strong>30 days</strong> later. Encrypted backups are overwritten within a further 14 days.</li>
+        <li>Some records are kept longer only where needed — for example security logs and purchase records — and are no longer linked to your account after deletion, unless the law requires otherwise.</li>
+        <li>Data stored only on your iPhone stays there until you delete it in the app or delete the app.</li>
+      </ul>
+    </section>
 
-      <section class="card" id="en-security">
-        <h2><span class="num">12.</span>Security</h2>
-        <p>All traffic between the app and our servers is encrypted with HTTPS. Passwords are stored as salted hashes, sessions use short-lived tokens, photos are accessed through short-lived signed links, and access to production systems is restricted. No method of storage or transmission is completely secure, but we work hard to protect your data and will notify you and the authorities of a breach where the law requires.</p>
-      </section>
+    <section class="card" id="security" data-i18n-html="p.security">
+      <h2><span class="num">12.</span>Security</h2>
+      <p>All traffic between the app and our servers is encrypted with HTTPS. Passwords are stored as salted hashes, sessions use short-lived tokens, photos are accessed through short-lived signed links, and access to production systems is restricted. No method of storage or transmission is completely secure, but we work hard to protect your data and will notify you and the authorities of a breach where the law requires.</p>
+    </section>
 
-      <section class="card" id="en-rights">
-        <h2><span class="num">13.</span>Your choices and rights</h2>
-        <ul>
-          <li><strong>Access and export:</strong> export your journal as CSV in <em>Profile ▸ Your data</em>, or ask us for a copy of your account data.</li>
-          <li><strong>Correct:</strong> edit your profile and journal entries in the app.</li>
-          <li><strong>Delete:</strong> delete your account in <em>Profile ▸ Account ▸ Delete Account</em>, or clear the journal on your iPhone in <em>Profile ▸ Your data</em>.</li>
-          <li><strong>Withdraw consent:</strong> turn off Apple Health, camera, microphone or notifications in iOS Settings, change your ad privacy choice, or stop using online AI features.</li>
-          <li><strong>Other rights:</strong> depending on where you live, you may also have the right to object to or restrict processing, to data portability, and to complain to your data-protection authority.</li>
-        </ul>
-        <p>To make a request, email us from the address on your account. We will reply within the time the law requires, usually within 30 days.</p>
-      </section>
+    <section class="card" id="rights" data-i18n-html="p.rights">
+      <h2><span class="num">13.</span>Your choices and rights</h2>
+      <ul>
+        <li><strong>Access and export:</strong> export your journal as CSV in <em>Profile ▸ Privacy</em>, or ask us for a copy of your account data.</li>
+        <li><strong>Correct:</strong> edit your profile and journal entries in the app.</li>
+        <li><strong>Delete:</strong> delete your account in <em>Profile ▸ Account ▸ Delete Account</em>, or clear the journal on your iPhone in <em>Profile ▸ Privacy</em>.</li>
+        <li><strong>Withdraw consent:</strong> turn off Apple Health, camera, microphone or notifications in iOS Settings, change your ad privacy choice, or stop using online AI features.</li>
+        <li><strong>Other rights:</strong> depending on where you live, you may also have the right to object to or restrict processing, to data portability, and to complain to your data-protection authority.</li>
+      </ul>
+      <p>To make a request, email us from the address on your account. We will reply within the time the law requires, usually within 30 days.</p>
+    </section>
 
-      <section class="card" id="en-transfer">
-        <h2><span class="num">14.</span>International transfers</h2>
-        <p>Our servers and service providers may be located outside your country, for example in Singapore, the United States or the European Union. When we transfer data, we use appropriate safeguards such as the providers’ standard contractual clauses.</p>
-      </section>
+    <section class="card" id="transfer" data-i18n-html="p.transfer">
+      <h2><span class="num">14.</span>International transfers</h2>
+      <p>Our servers and service providers may be located outside your country, for example in Singapore, the United States or the European Union. When we transfer data, we use appropriate safeguards such as the providers’ standard contractual clauses, and complete the procedures required by Vietnamese law where needed.</p>
+    </section>
 
-      <section class="card" id="en-kids">
-        <h2><span class="num">15.</span>Children</h2>
-        <p>Calokra is not intended for children under 13 and we do not knowingly collect their personal data. Users aged 13 to 17 should use Calokra only with the involvement of a parent or guardian. If you believe a child has given us personal data, contact us and we will delete it.</p>
-      </section>
+    <section class="card" id="kids" data-i18n-html="p.kids">
+      <h2><span class="num">15.</span>Children</h2>
+      <p>Calokra is not intended for children under 13 and we do not knowingly collect their personal data. Users aged 13 to 17 should use Calokra only with the involvement of a parent or guardian. If you believe a child has given us personal data, contact us and we will delete it.</p>
+    </section>
 
-      <section class="card" id="en-changes">
-        <h2><span class="num">16.</span>Changes and contact</h2>
-        <p>If we change this policy, we will publish the new version on this page with a new date and, for significant changes, let you know in the app.</p>
-        <p>Questions or requests about privacy? Write to <a class="email" href="mailto:forwork.hieunt@gmail.com?subject=Calokra%20privacy">forwork.hieunt@gmail.com</a></p>
-      </section>
-    </div>
-
-    <!-- ===================== TIẾNG VIỆT ===================== -->
-    <div data-l="vi" lang="vi">
-      <section class="card">
-        <h2>Mục lục</h2>
-        <ol class="toc">
-          <li><a href="#vi-who">Chúng tôi là ai</a></li>
-          <li><a href="#vi-provide">Thông tin bạn cung cấp</a></li>
-          <li><a href="#vi-auto">Thông tin thu thập tự động</a></li>
-          <li><a href="#vi-device">Những gì ở lại trên iPhone</a></li>
-          <li><a href="#vi-use">Cách chúng tôi sử dụng thông tin</a></li>
-          <li><a href="#vi-health">Apple Health</a></li>
-          <li><a href="#vi-ai">Tính năng AI và Kori</a></li>
-          <li><a href="#vi-share">Chúng tôi chia sẻ với ai</a></li>
-          <li><a href="#vi-ads">Quảng cáo</a></li>
-          <li><a href="#vi-perm">Quyền truy cập</a></li>
-          <li><a href="#vi-keep">Thời gian lưu trữ</a></li>
-          <li><a href="#vi-security">Bảo mật</a></li>
-          <li><a href="#vi-rights">Lựa chọn và quyền của bạn</a></li>
-          <li><a href="#vi-transfer">Chuyển dữ liệu ra nước ngoài</a></li>
-          <li><a href="#vi-kids">Trẻ em</a></li>
-          <li><a href="#vi-changes">Thay đổi và liên hệ</a></li>
-        </ol>
-      </section>
-
-      <section class="card" id="vi-who">
-        <h2><span class="num">1.</span>Chúng tôi là ai</h2>
-        <p>Calokra (“Calokra”, “chúng tôi”) là ứng dụng nhật ký calo, dinh dưỡng, nước uống, nhịn ăn và cân nặng trên iPhone, do một nhà phát triển độc lập xây dựng và vận hành. Chính sách này áp dụng cho ứng dụng Calokra trên iOS, các widget và máy chủ Calokra phục vụ tài khoản, đồng bộ và tính năng AI. Chúng tôi là bên kiểm soát dữ liệu cá nhân được mô tả tại đây.</p>
-        <p>Bạn có thể dùng nhật ký Calokra trên iPhone mà không cần tài khoản. Chỉ cần đăng nhập với những tính năng hoạt động qua máy chủ của chúng tôi như đồng bộ, Kori — huấn luyện viên AI, nhận diện món bằng AI online, kết nối với người thương và Calokra Plus gắn với tài khoản.</p>
-      </section>
-
-      <section class="card" id="vi-provide">
-        <h2><span class="num">2.</span>Thông tin bạn cung cấp</h2>
-        <ul>
-          <li><strong>Tài khoản.</strong> Địa chỉ email và mật khẩu (chúng tôi chỉ lưu bản băm có muối, không bao giờ lưu mật khẩu gốc), hoặc mã định danh và email mà Apple hay Google chia sẻ khi bạn chọn Đăng nhập bằng Apple/Google. Nếu bạn dùng Ẩn địa chỉ email, chúng tôi chỉ nhận địa chỉ chuyển tiếp. Tên hiển thị (không bắt buộc).</li>
-          <li><strong>Hồ sơ và mục tiêu.</strong> Thông tin bạn nhập để tính mục tiêu như giới tính, ngày sinh hoặc tuổi, chiều cao, cân nặng hiện tại và mục tiêu, mức độ vận động, chế độ ăn, thành phần cần tránh và mục tiêu dinh dưỡng.</li>
-          <li><strong>Nhật ký.</strong> Bữa ăn và món ăn, khẩu phần, calo và chất dinh dưỡng, nước uống, các lần nhịn ăn, hoạt động, cân nặng và ảnh tiến trình bạn đính kèm, món yêu thích, lời nhắc và thực đơn.</li>
-          <li><strong>Ảnh và giọng nói.</strong> Ảnh món ăn bạn chụp hoặc chọn, và lời bạn đọc khi ghi bữa. Xem mục 4 về phần xử lý trên máy và mục 7 về AI online.</li>
-          <li><strong>Tin nhắn với Kori.</strong> Câu hỏi và tin nhắn bạn gửi cho huấn luyện viên AI, cùng những ghi chú ngắn Kori lưu về sở thích của bạn (ví dụ “thích món chay”) để câu trả lời phù hợp hơn.</li>
-          <li><strong>Kết nối người thương.</strong> Nếu bạn kết nối với một người, gồm mã mời, các mục chia sẻ bạn bật, và các lượt thả cảm xúc, lời nhắc hai bạn gửi cho nhau.</li>
-          <li><strong>Hỗ trợ.</strong> Bất cứ nội dung nào bạn gửi khi email cho chúng tôi.</li>
-        </ul>
-      </section>
-
-      <section class="card" id="vi-auto">
-        <h2><span class="num">3.</span>Thông tin thu thập tự động</h2>
-        <ul>
-          <li><strong>Thông tin thiết bị và ứng dụng.</strong> Phiên bản app, phiên bản iOS, dòng máy, ngôn ngữ, khu vực và múi giờ, dùng để vận hành dịch vụ và sửa lỗi.</li>
-          <li><strong>Nhật ký bảo mật và dịch vụ.</strong> Sự kiện đăng nhập, địa chỉ IP và thông tin yêu cầu, dùng để bảo vệ tài khoản, giới hạn tần suất và chống lạm dụng. Các nhật ký này không bao giờ chứa mật khẩu hay token.</li>
-          <li><strong>Phân tích sử dụng.</strong> Qua Google Firebase Analytics, chúng tôi đo cách ứng dụng được dùng — ví dụ lượt xem màn hình, lượt mở app và lượt nhấn vào ưu đãi Calokra Plus. Firebase Remote Config giúp điều chỉnh cấu hình và thử nghiệm biến thể; Firebase App Check giúp xác nhận yêu cầu đến từ ứng dụng thật.</li>
-          <li><strong>Giao dịch mua.</strong> Khi bạn đăng ký Calokra Plus, Apple gửi cho chúng tôi thông tin giao dịch có chữ ký (gói, ngày, trạng thái gia hạn) để mở khoá Plus cho tài khoản. Chúng tôi không bao giờ nhận thông tin thẻ thanh toán của bạn.</li>
-          <li><strong>Thông báo.</strong> Nếu bạn cho phép thông báo, một mã push từ Apple để gửi lời nhắc, hoạt động của người thương và bản tổng kết tuần.</li>
-        </ul>
-      </section>
-
-      <section class="card" id="vi-device">
-        <h2><span class="num">4.</span>Những gì ở lại trên iPhone</h2>
-        <ul>
-          <li><strong>Giọng nói.</strong> Lời nói được chuyển thành chữ ngay trên iPhone bằng nhận diện giọng nói trên máy của Apple, hoặc một mô hình giọng nói tuỳ chọn được tải về máy một lần. Bản ghi âm không được gửi tới Calokra.</li>
-          <li><strong>Máy ảnh và mã vạch.</strong> Khung xem máy ảnh và nhận diện món trên máy chạy cục bộ. Khi quét mã vạch, chỉ mã sản phẩm được gửi tới Open Food Facts để tra cứu.</li>
-          <li><strong>Nhật ký trên máy.</strong> Nhật ký được lưu trong vùng lưu trữ riêng của app. Nếu bạn không đăng nhập, dữ liệu chỉ nằm trên thiết bị. Bạn có thể xuất CSV hoặc xoá bất cứ lúc nào trong <em>Hồ sơ ▸ Dữ liệu của bạn</em>.</li>
-        </ul>
-      </section>
-
-      <section class="card" id="vi-use">
-        <h2><span class="num">5.</span>Cách chúng tôi sử dụng thông tin</h2>
-        <ul>
-          <li>Cung cấp Calokra: lưu nhật ký, tính mục tiêu calo và dinh dưỡng, hiển thị xu hướng và điểm sức khoẻ, đồng bộ dữ liệu giữa các thiết bị.</li>
-          <li>Cung cấp các tính năng AI bạn chọn dùng như nhận diện món trong ảnh, trả lời câu hỏi với Kori, gợi ý món và tổng kết tuần.</li>
-          <li>Quản lý tài khoản, xác minh email, đặt lại mật khẩu và gửi email dịch vụ như mã xác minh.</li>
-          <li>Cung cấp Calokra Plus và áp dụng giới hạn hằng ngày của gói Free và Plus.</li>
-          <li>Gửi các thông báo bạn đã bật.</li>
-          <li>Bảo đảm an toàn cho Calokra, ngăn gian lận, lạm dụng và tuân thủ pháp luật.</li>
-          <li>Hiểu cách ứng dụng được dùng ở dạng tổng hợp để cải thiện sản phẩm.</li>
-        </ul>
-        <p>Khi áp dụng các luật bảo vệ dữ liệu như GDPR hay Nghị định 13/2023/NĐ-CP của Việt Nam, chúng tôi dựa trên: thực hiện hợp đồng với bạn (cung cấp tính năng bạn dùng); sự đồng ý của bạn (ví dụ truy cập Apple Health, thông báo, gửi ảnh món tới AI online và quảng cáo cá nhân hoá khi luật yêu cầu) — bạn có thể rút lại bất cứ lúc nào; lợi ích chính đáng (bảo mật, chống lạm dụng, cải thiện app); và nghĩa vụ pháp lý.</p>
-        <p>Chúng tôi <strong>không</strong> bán dữ liệu cá nhân của bạn và không dùng nhật ký hay dữ liệu sức khoẻ để xây dựng hồ sơ quảng cáo.</p>
-      </section>
-
-      <section class="card" id="vi-health">
-        <h2><span class="num">6.</span>Apple Health</h2>
-        <p>Khi bạn cho phép, Calokra có thể <strong>đọc</strong> bài tập, năng lượng vận động, bước chân và cân nặng từ Apple Health, và <strong>ghi</strong> calo, chất dinh dưỡng, nước uống và cân nặng theo lựa chọn của bạn. Bạn quyết định chính xác loại dữ liệu nào được chia sẻ và có thể thay đổi bất cứ lúc nào trong app Sức khoẻ hoặc Cài đặt iOS.</p>
-        <ul>
-          <li>Bài tập và cân nặng nhập từ Apple Health trở thành mục trong nhật ký Calokra và, nếu bạn đăng nhập, được đồng bộ vào tài khoản như các mục nhật ký khác để hiển thị trong xu hướng và trong ngữ cảnh của Kori.</li>
-          <li>Chúng tôi không bao giờ dùng thông tin từ Apple Health cho quảng cáo, tiếp thị hay khai thác dữ liệu, không bao giờ bán và không chia sẻ cho bên thứ ba, ngoại trừ các nhà cung cấp dịch vụ giúp vận hành Calokra theo điều kiện trong chính sách này.</li>
-        </ul>
-      </section>
-
-      <section class="card" id="vi-ai">
-        <h2><span class="num">7.</span>Tính năng AI và Kori</h2>
-        <p>Một số tính năng dùng AI tạo sinh. Khi bạn sử dụng, thông tin cần thiết được gửi qua kết nối mã hoá tới máy chủ Calokra và xử lý bằng Gemini API của Google:</p>
-        <ul>
-          <li><strong>Nhận diện món online:</strong> ảnh món bạn chọn và mô tả, nếu bạn thêm.</li>
-          <li><strong>Kori, tư vấn món và tổng kết:</strong> tin nhắn của bạn cùng ngữ cảnh liên quan từ hồ sơ và nhật ký — ví dụ mục tiêu, các bữa hôm nay và gần đây, nước uống, vận động và xu hướng cân nặng — để câu trả lời phù hợp với bạn.</li>
-        </ul>
-        <p>Google xử lý dữ liệu này với vai trò nhà cung cấp dịch vụ của chúng tôi theo điều khoản API của Google. Chúng tôi chỉ gửi những gì mỗi tính năng cần và không gửi kèm email của bạn. Câu trả lời của AI có thể sai hoặc thiếu; vui lòng đọc <a href="terms.html#vi-medical">lưu ý về sức khoẻ</a> trong Điều khoản sử dụng.</p>
-      </section>
-
-      <section class="card" id="vi-share">
-        <h2><span class="num">8.</span>Chúng tôi chia sẻ với ai</h2>
-        <p>Chúng tôi chỉ chia sẻ dữ liệu cá nhân như mô tả dưới đây:</p>
-        <ul>
-          <li><strong>Nhà cung cấp dịch vụ</strong> xử lý dữ liệu thay mặt và theo chỉ dẫn của chúng tôi: nhà cung cấp máy chủ đám mây và cơ sở dữ liệu; kho lưu trữ tương thích S3 cho ảnh; Google (Firebase Analytics, Remote Config và App Check, Đăng nhập Google, Gemini API và AdMob); Apple (Đăng nhập bằng Apple, mua hàng App Store, thông báo đẩy); và nhà cung cấp gửi email cho mã xác minh và email dịch vụ.</li>
-          <li><strong>Open Food Facts</strong>, chỉ nhận mã vạch bạn quét.</li>
-          <li><strong>Người thương của bạn</strong>, nếu hai bạn kết nối. Họ chỉ thấy các mục bạn bật — như trạng thái, calo, bữa ăn, ảnh món, nước uống hay nhịn ăn — và tất cả đều tắt cho tới khi bạn bật. Bạn có thể thay đổi hoặc huỷ kết nối bất cứ lúc nào.</li>
-          <li><strong>Lý do pháp lý và an toàn</strong>, khi pháp luật hoặc yêu cầu hợp pháp đòi hỏi, hoặc để bảo vệ quyền, sự an toàn và bảo mật của người dùng và người khác.</li>
-          <li><strong>Thay đổi chủ sở hữu</strong>, nếu Calokra được chuyển giao cho chủ sở hữu mới, người đó phải tiếp tục bảo vệ dữ liệu của bạn theo chính sách này.</li>
-        </ul>
-      </section>
-
-      <section class="card" id="vi-ads">
-        <h2><span class="num">9.</span>Quảng cáo</h2>
-        <p>Calokra có thể cung cấp quảng cáo có thưởng tuỳ chọn — ví dụ để mở thêm lượt hỏi Kori trên gói Free. Quảng cáo do Google AdMob cung cấp; AdMob có thể thu thập thông tin thiết bị và sử dụng như địa chỉ IP và tương tác với quảng cáo theo <a href="https://policies.google.com/technologies/ads?hl=vi" target="_blank" rel="noopener">chính sách của Google</a>.</p>
-        <ul>
-          <li>Calokra không xin quyền Theo dõi minh bạch ứng dụng (ATT), vì vậy AdMob không nhận được mã định danh quảng cáo (IDFA) qua ứng dụng của chúng tôi.</li>
-          <li>Khi luật yêu cầu (ví dụ tại EEA, Vương quốc Anh và Thuỵ Sĩ), chúng tôi xin sự đồng ý của bạn bằng biểu mẫu của Google. Bạn có thể xem lại lựa chọn trong <em>Hồ sơ ▸ Dữ liệu của bạn ▸ Quyền riêng tư quảng cáo</em>.</li>
-          <li>Không có dữ liệu nhật ký, hồ sơ hay sức khoẻ nào được chia sẻ cho mạng quảng cáo.</li>
-        </ul>
-      </section>
-
-      <section class="card" id="vi-perm">
-        <h2><span class="num">10.</span>Quyền truy cập</h2>
-        <p>Calokra chỉ hỏi khi bạn dùng tính năng cần đến quyền đó. Bạn có thể thay đổi bất cứ lúc nào trong Cài đặt iOS.</p>
-        <ul class="rows">
-          <li>
-            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg></span>
-            <div><strong>Máy ảnh</strong><span>Chụp ảnh món ăn và quét mã vạch trên bao bì.</span></div>
-          </li>
-          <li>
-            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/></svg></span>
-            <div><strong>Ảnh</strong><span>Chỉ những ảnh bạn chọn trong trình chọn ảnh của hệ thống. Calokra không thấy phần còn lại của thư viện.</span></div>
-          </li>
-          <li>
-            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg></span>
-            <div><strong>Micrô và Nhận diện giọng nói</strong><span>Chuyển lời bạn nói thành chữ khi ghi bữa, ngay trên iPhone.</span></div>
-          </li>
-          <li>
-            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span>
-            <div><strong>Apple Health</strong><span>Chỉ đọc và ghi các loại dữ liệu bạn chọn (xem mục 6).</span></div>
-          </li>
-          <li>
-            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span>
-            <div><strong>Thông báo</strong><span>Nhắc ghi bữa và uống nước, hẹn giờ nhịn ăn, hoạt động của người thương và tổng kết tuần.</span></div>
-          </li>
-        </ul>
-      </section>
-
-      <section class="card" id="vi-keep">
-        <h2><span class="num">11.</span>Thời gian lưu trữ</h2>
-        <ul>
-          <li>Chúng tôi lưu dữ liệu tài khoản trong suốt thời gian tài khoản còn hoạt động. Các mục bạn xoá sẽ bị gỡ khỏi đồng bộ và khỏi hệ thống đang hoạt động.</li>
-          <li>Khi bạn xoá tài khoản, bạn được đăng xuất khỏi mọi thiết bị ngay lập tức và dữ liệu được lên lịch xoá vĩnh viễn sau <strong>30 ngày</strong>. Bản sao lưu mã hoá được ghi đè trong vòng 14 ngày tiếp theo.</li>
-          <li>Một số bản ghi chỉ được giữ lâu hơn khi cần thiết — ví dụ nhật ký bảo mật và lịch sử giao dịch — và không còn gắn với tài khoản của bạn sau khi xoá, trừ khi pháp luật yêu cầu khác.</li>
-          <li>Dữ liệu chỉ nằm trên iPhone sẽ ở đó cho tới khi bạn xoá trong app hoặc gỡ app.</li>
-        </ul>
-      </section>
-
-      <section class="card" id="vi-security">
-        <h2><span class="num">12.</span>Bảo mật</h2>
-        <p>Mọi kết nối giữa app và máy chủ đều được mã hoá bằng HTTPS. Mật khẩu được lưu dưới dạng băm có muối, phiên đăng nhập dùng token ngắn hạn, ảnh được truy cập qua liên kết có chữ ký và hết hạn nhanh, và quyền truy cập hệ thống vận hành được giới hạn. Không có phương thức lưu trữ hay truyền tải nào an toàn tuyệt đối, nhưng chúng tôi luôn nỗ lực bảo vệ dữ liệu của bạn và sẽ thông báo cho bạn cùng cơ quan chức năng về sự cố khi pháp luật yêu cầu.</p>
-      </section>
-
-      <section class="card" id="vi-rights">
-        <h2><span class="num">13.</span>Lựa chọn và quyền của bạn</h2>
-        <ul>
-          <li><strong>Truy cập và xuất dữ liệu:</strong> xuất nhật ký dạng CSV trong <em>Hồ sơ ▸ Dữ liệu của bạn</em>, hoặc yêu cầu chúng tôi gửi bản sao dữ liệu tài khoản.</li>
-          <li><strong>Chỉnh sửa:</strong> sửa hồ sơ và các mục nhật ký ngay trong app.</li>
-          <li><strong>Xoá:</strong> xoá tài khoản trong <em>Hồ sơ ▸ Tài khoản ▸ Xóa tài khoản</em>, hoặc xoá nhật ký trên iPhone trong <em>Hồ sơ ▸ Dữ liệu của bạn</em>.</li>
-          <li><strong>Rút lại đồng ý:</strong> tắt Apple Health, máy ảnh, micrô hoặc thông báo trong Cài đặt iOS, thay đổi lựa chọn quyền riêng tư quảng cáo, hoặc ngừng dùng tính năng AI online.</li>
-          <li><strong>Các quyền khác:</strong> tuỳ nơi bạn sống, bạn còn có quyền phản đối hoặc hạn chế xử lý, quyền chuyển dữ liệu và quyền khiếu nại tới cơ quan bảo vệ dữ liệu.</li>
-        </ul>
-        <p>Để gửi yêu cầu, hãy email cho chúng tôi từ địa chỉ gắn với tài khoản. Chúng tôi sẽ phản hồi trong thời hạn pháp luật quy định, thường trong vòng 30 ngày.</p>
-      </section>
-
-      <section class="card" id="vi-transfer">
-        <h2><span class="num">14.</span>Chuyển dữ liệu ra nước ngoài</h2>
-        <p>Máy chủ và nhà cung cấp dịch vụ của chúng tôi có thể đặt ngoài quốc gia của bạn, ví dụ tại Singapore, Hoa Kỳ hoặc Liên minh châu Âu. Khi chuyển dữ liệu, chúng tôi áp dụng các biện pháp bảo vệ phù hợp như điều khoản hợp đồng mẫu của nhà cung cấp, và thực hiện thủ tục theo quy định của pháp luật Việt Nam khi cần.</p>
-      </section>
-
-      <section class="card" id="vi-kids">
-        <h2><span class="num">15.</span>Trẻ em</h2>
-        <p>Calokra không dành cho trẻ em dưới 13 tuổi và chúng tôi không cố ý thu thập dữ liệu cá nhân của trẻ. Người dùng từ 13 đến 17 tuổi chỉ nên dùng Calokra với sự đồng ý và theo dõi của cha mẹ hoặc người giám hộ. Nếu bạn cho rằng một trẻ em đã cung cấp dữ liệu cho chúng tôi, hãy liên hệ để chúng tôi xoá.</p>
-      </section>
-
-      <section class="card" id="vi-changes">
-        <h2><span class="num">16.</span>Thay đổi và liên hệ</h2>
-        <p>Khi thay đổi chính sách này, chúng tôi sẽ đăng phiên bản mới tại trang này kèm ngày cập nhật và, với thay đổi quan trọng, sẽ thông báo trong app.</p>
-        <p>Có câu hỏi hoặc yêu cầu về quyền riêng tư? Hãy viết cho <a class="email" href="mailto:forwork.hieunt@gmail.com?subject=Calokra%20privacy">forwork.hieunt@gmail.com</a></p>
-      </section>
-    </div>
+    <section class="card" id="changes" data-i18n-html="p.changes">
+      <h2><span class="num">16.</span>Changes and contact</h2>
+      <p>If we change this policy, we will publish the new version on this page with a new date and, for significant changes, let you know in the app.</p>
+      <p>Questions or requests about privacy? Write to <a class="email" href="mailto:forwork.hieunt@gmail.com?subject=Calokra%20privacy">forwork.hieunt@gmail.com</a></p>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
-      <p><span data-l="en">Last updated: December 19, 2026</span><span data-l="vi">Cập nhật lần cuối: 19 tháng 12, 2026</span></p>
+      <p><span data-i18n="footer.updated">Last updated</span>: <time data-date="2026-12-19" datetime="2026-12-19">December 19, 2026</time></p>
       <p>© 2026 Calokra</p>
     </div>
   </footer>
