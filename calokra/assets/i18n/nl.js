@@ -36,7 +36,7 @@
   "p.who": `
       <h2><span class="num">1.</span>Wie we zijn</h2>
       <p>Calokra („Calokra”, „we”, „ons”) is een dagboek voor calorieën, voeding, water, vasten en gewicht voor iPhone, ontwikkeld en beheerd door een onafhankelijke ontwikkelaar. Dit beleid geldt voor de Calokra-app voor iOS, de widgets en de Calokra-servers voor accounts, synchronisatie en AI-functies. Wij zijn de verwerkingsverantwoordelijke voor de hier beschreven persoonsgegevens.</p>
-      <p>Je kunt het Calokra-dagboek op je iPhone zonder account gebruiken. Inloggen is alleen nodig voor functies die via onze servers werken, zoals synchronisatie, Kori de AI-coach, online AI-herkenning van eten, de koppeling met je partner en Calokra Plus op je account.</p>`,
+      <p>Je hebt een account nodig om Calokra te gebruiken. Het houdt je dagboek beschikbaar via onze servers en wordt gebruikt voor synchronisatie, Kori de AI-coach, online AI-herkenning van eten, de koppeling met je partner en Calokra Plus.</p>`,
   "p.provide": `
       <h2><span class="num">2.</span>Informatie die je zelf geeft</h2>
       <ul>
@@ -62,7 +62,7 @@
       <ul>
         <li><strong>Spraak.</strong> Gesproken tekst wordt op je iPhone omgezet met de spraakherkenning op het apparaat van Apple, of met een optioneel spraakmodel dat één keer naar je apparaat wordt gedownload. Audio-opnames worden niet naar Calokra gestuurd.</li>
         <li><strong>Camera en barcodes.</strong> Het camerabeeld en de herkenning van eten op het apparaat werken lokaal. Bij het scannen van een barcode wordt alleen het productnummer naar Open Food Facts gestuurd om het product op te zoeken.</li>
-        <li><strong>Lokaal dagboek.</strong> Je dagboek staat in de privéopslag van de app. Als je niet bent ingelogd, blijft het alleen op je apparaat. Je kunt het altijd als CSV exporteren of wissen via <em>Profiel ▸ Privacy</em>.</li>
+        <li><strong>Lokaal dagboek.</strong> Je dagboek staat in de privéopslag van de app en, als synchronisatie aanstaat, ook in je account. Je kunt het altijd als CSV exporteren of van je iPhone wissen via <em>Profiel ▸ Privacy</em>.</li>
       </ul>`,
   "p.use": `
       <h2><span class="num">5.</span>Hoe we informatie gebruiken</h2>
@@ -75,13 +75,14 @@
         <li>Om Calokra veilig te houden, fraude en misbruik te voorkomen en de wet na te leven.</li>
         <li>Om op geaggregeerd niveau te begrijpen hoe de app wordt gebruikt en die te verbeteren.</li>
       </ul>
-      <p>Waar privacywetten zoals de AVG of het Vietnamese Decreet 13/2023/ND-CP van toepassing zijn, baseren we ons op: de uitvoering van onze overeenkomst met jou (de functies leveren die je gebruikt); je toestemming (bijvoorbeeld voor toegang tot Apple Gezondheid, meldingen, het sturen van maaltijdfoto’s naar online AI en, waar vereist, gepersonaliseerde advertenties), die je altijd kunt intrekken; ons gerechtvaardigd belang (beveiliging, misbruik voorkomen, de app verbeteren); en wettelijke verplichtingen.</p>
+      <p>Waar privacywetten zoals de AVG of het Vietnamese Decreet 13/2023/ND-CP van toepassing zijn, baseren we ons op: de uitvoering van onze overeenkomst met jou (de functies leveren die je gebruikt); je toestemming (bijvoorbeeld voor toegang tot Apple Gezondheid, meldingen, en AI-verwerking door Google Gemini), die je altijd kunt intrekken; ons gerechtvaardigd belang (beveiliging, misbruik voorkomen, de app verbeteren); en wettelijke verplichtingen.</p>
       <p>We verkopen je persoonsgegevens <strong>niet</strong> en gebruiken je dagboek of gezondheidsgegevens niet om advertentieprofielen op te bouwen.</p>`,
   "p.health": `
       <h2><span class="num">6.</span>Apple Gezondheid</h2>
-      <p>Met je toestemming kan Calokra workouts, actieve energie, stappen en gewicht uit Apple Gezondheid <strong>lezen</strong>, en de calorieën, voedingsstoffen, water en het gewicht die jij kiest <strong>schrijven</strong>. Jij bepaalt precies welke gegevenstypen worden gedeeld en kunt dat altijd wijzigen in de Gezondheid-app of de iOS-instellingen.</p>
+      <p>Met je toestemming kan Calokra workouts, actieve energie, rustenergie, stappen, slaap, lengte en gewicht uit Apple Gezondheid <strong>lezen</strong>, en de calorieën, voedingsstoffen, water en het gewicht die jij kiest <strong>schrijven</strong>. Jij bepaalt precies welke gegevenstypen worden gedeeld en kunt dat altijd wijzigen in de Gezondheid-app of de iOS-instellingen. Lengte en rustenergie worden alleen gelezen wanneer je je plan instelt.</p>
       <ul>
         <li>Workouts en gewicht die uit Apple Gezondheid worden geïmporteerd, worden items in je Calokra-dagboek en worden, als je bent ingelogd, net als andere items met je account gesynchroniseerd, zodat ze in je trends en in de context van Kori kunnen verschijnen.</li>
+        <li>Als je AI-verwerking toestaat, maken relevante workouts en gewichtsgegevens deel uit van de dagboekgegevens die naar Google Gemini worden gestuurd (zie sectie 7).</li>
         <li>We gebruiken informatie uit Apple Gezondheid nooit voor advertenties, marketing of datamining, verkopen die nooit en delen die nooit met derden, behalve met dienstverleners die ons helpen Calokra te laten werken volgens dit beleid.</li>
       </ul>`,
   "p.ai": `
@@ -89,14 +90,15 @@
       <p>Sommige functies werken met generatieve AI. Als je ze gebruikt, wordt de benodigde informatie via een versleutelde verbinding naar de Calokra-servers gestuurd en verwerkt met de Gemini API van Google:</p>
       <ul>
         <li><strong>Online herkenning van eten:</strong> de maaltijdfoto die je kiest en, als je die toevoegt, een omschrijving.</li>
-        <li><strong>Kori, voedingsadvies en overzichten:</strong> je bericht plus relevante context uit je profiel en dagboek — zoals je doelen, de maaltijden van vandaag en recent, water, activiteit en gewichtsverloop — zodat de antwoorden bij jou passen.</li>
+        <li><strong>Kori, voedingsadvies, voortgangsanalyse en overzichten:</strong> je bericht, recente berichten en Kori’s notities over jou, plus relevante context uit je profiel en dagboek — zoals je naam, doelen, dieet, allergieën, maaltijden, water, vasten, activiteit en gewicht, inclusief workouts en gewicht uit Apple Gezondheid — zodat de antwoorden bij jou passen.</li>
       </ul>
+      <p><strong>Jouw toestemming.</strong> Calokra vraagt je toestemming voordat er voor het eerst gegevens naar Google Gemini worden gestuurd. Als je weigert, wordt er niets verstuurd en kun je nog steeds eten loggen en je dagboek gebruiken. Je kunt je toestemming altijd intrekken in <em>Profiel ▸ Privacy</em>.</p>
       <p>Google verwerkt deze gegevens als onze dienstverlener onder zijn API-voorwaarden. We sturen alleen wat elke functie nodig heeft en nooit je e-mailadres. AI-antwoorden kunnen onjuist of onvolledig zijn; lees de <a href="terms.html#medical">gezondheidsdisclaimer</a> in onze Gebruiksvoorwaarden.</p>`,
   "p.share": `
       <h2><span class="num">8.</span>Met wie we delen</h2>
       <p>We delen persoonsgegevens alleen zoals hier beschreven:</p>
       <ul>
-        <li><strong>Dienstverleners</strong> die gegevens namens ons en alleen volgens onze instructies verwerken: aanbieders van cloudhosting en databases; S3-compatibele opslag voor foto’s; Google (Firebase Analytics, Remote Config en App Check, Inloggen met Google, Gemini API en AdMob); Apple (Log in met Apple, App Store-aankopen, pushmeldingen); en een e-maildienst voor verificatie- en service-e-mails.</li>
+        <li><strong>Dienstverleners</strong> die gegevens namens ons en alleen volgens onze instructies verwerken: aanbieders van cloudhosting en databases; S3-compatibele opslag voor foto’s; Google (Firebase Analytics, Remote Config en App Check, Inloggen met Google en Gemini API); Apple (Log in met Apple, App Store-aankopen, pushmeldingen); en een e-maildienst voor verificatie- en service-e-mails.</li>
         <li><strong>Open Food Facts</strong>, dat alleen het barcodenummer ontvangt dat je scant.</li>
         <li><strong>Je partner</strong>, als jullie gekoppeld zijn. Die ziet alleen de categorieën die jij inschakelt — zoals status, calorieën, maaltijden, maaltijdfoto’s, water of vasten — en alles staat uit tot je het aanzet. Je kunt dit altijd wijzigen of de koppeling verbreken.</li>
         <li><strong>Juridische en veiligheidsredenen</strong>, als de wet of een geldig juridisch verzoek dat vereist, of om de rechten, veiligheid en beveiliging van onze gebruikers of anderen te beschermen.</li>
@@ -104,12 +106,7 @@
       </ul>`,
   "p.ads": `
       <h2><span class="num">9.</span>Advertenties</h2>
-      <p>Calokra kan optionele advertenties met beloning aanbieden, bijvoorbeeld om met het Free-abonnement extra vragen aan Kori te ontgrendelen. Deze advertenties worden geleverd door Google AdMob, dat apparaat- en gebruiksgegevens zoals je IP-adres en interacties met advertenties kan verzamelen volgens het <a href="https://policies.google.com/technologies/ads?hl=nl" target="_blank" rel="noopener">beleid van Google</a>.</p>
-      <ul>
-        <li>Calokra vraagt geen toestemming voor App Tracking Transparency, dus de advertentie-ID (IDFA) is via onze app niet beschikbaar voor AdMob.</li>
-        <li>Waar vereist (bijvoorbeeld in de EER, het VK en Zwitserland) vragen we je toestemming via het toestemmingsformulier van Google. Je keuze kun je bekijken via <em>Profiel ▸ Privacy ▸ Advertentieprivacy</em>.</li>
-        <li>Er worden geen dagboek-, profiel- of gezondheidsgegevens gedeeld met advertentienetwerken.</li>
-      </ul>`,
+      <p>Calokra toont geen advertenties en bevat geen advertentie-SDK. We delen je dagboek-, profiel- of gezondheidsgegevens niet met advertentienetwerken en volgen je niet in apps en op websites van andere bedrijven.</p>`,
   "p.perm": `
         <h2><span class="num">10.</span>Toestemmingen</h2>
         <p>Calokra vraagt pas om toestemming als je een functie gebruikt die die nodig heeft. Je kunt elke keuze wijzigen in de iOS-instellingen.</p>`,
@@ -140,7 +137,7 @@
         <li><strong>Inzage en export:</strong> exporteer je dagboek als CSV via <em>Profiel ▸ Privacy</em>, of vraag ons om een kopie van je accountgegevens.</li>
         <li><strong>Correctie:</strong> bewerk je profiel en dagboekitems in de app.</li>
         <li><strong>Verwijderen:</strong> verwijder je account via <em>Profiel ▸ Account ▸ Account verwijderen</em>, of wis het dagboek op je iPhone via <em>Profiel ▸ Privacy</em>.</li>
-        <li><strong>Toestemming intrekken:</strong> zet Apple Gezondheid, camera, microfoon of meldingen uit in de iOS-instellingen, wijzig je keuze voor advertentieprivacy of stop met het gebruik van online AI-functies.</li>
+        <li><strong>Toestemming intrekken:</strong> zet Apple Gezondheid, camera, microfoon of meldingen uit in de iOS-instellingen, of zet verwerking door Google Gemini uit in <em>Profiel ▸ Privacy</em>.</li>
         <li><strong>Overige rechten:</strong> afhankelijk van waar je woont, heb je mogelijk ook het recht om bezwaar te maken tegen of beperking te vragen van de verwerking, het recht op dataportabiliteit en het recht om een klacht in te dienen bij je privacytoezichthouder.</li>
       </ul>
       <p>Stuur voor een verzoek een e-mail vanaf het adres van je account. We reageren binnen de wettelijke termijn, meestal binnen 30 dagen.</p>`,
@@ -164,7 +161,7 @@
         <li><a href="#medical">Gezondheidsdisclaimer</a></li>
         <li><a href="#account">Voorwaarden voor gebruik en je account</a></li>
         <li><a href="#plus">Calokra Plus-abonnementen</a></li>
-        <li><a href="#ai">AI-functies, limieten en advertenties</a></li>
+        <li><a href="#ai">AI-functies en limieten</a></li>
         <li><a href="#content">Jouw content</a></li>
         <li><a href="#partner">Koppeling met je partner</a></li>
         <li><a href="#use">Toegestaan gebruik</a></li>
@@ -191,7 +188,7 @@
       <h2><span class="num">3.</span>Voorwaarden voor gebruik en je account</h2>
       <ul>
         <li>Je moet minstens 13 jaar oud zijn om Calokra te gebruiken. Ben je jonger dan 18, of minderjarig waar je woont, dan mag je Calokra alleen gebruiken met toestemming en betrokkenheid van een ouder of voogd.</li>
-        <li>Voor sommige functies is een account nodig, aangemaakt met e-mail en wachtwoord, Log in met Apple of Google. Geef juiste gegevens op, houd je wachtwoord geheim en laat het ons weten als je ongeautoriseerde toegang vermoedt. Je bent verantwoordelijk voor activiteiten op je account.</li>
+        <li>Voor Calokra is een account nodig, aangemaakt met e-mail en wachtwoord, Log in met Apple of Google. Geef juiste gegevens op, houd je wachtwoord geheim en laat het ons weten als je ongeautoriseerde toegang vermoedt. Je bent verantwoordelijk voor activiteiten op je account.</li>
         <li>Je kunt je account altijd verwijderen via <em>Profiel ▸ Account ▸ Account verwijderen</em>. Het verwijderen van je account beëindigt geen App Store-abonnement — zie sectie 4.</li>
       </ul>`,
   "t.plus": `
@@ -205,11 +202,10 @@
         <li>Gebruik <em>Aankopen herstellen</em> om Plus op een nieuw apparaat of na herinstallatie te gebruiken. Bij prijswijzigingen informeren we je zoals Apple en de toepasselijke wet vereisen.</li>
       </ul>`,
   "t.ai": `
-      <h2><span class="num">5.</span>AI-functies, limieten en advertenties</h2>
+      <h2><span class="num">5.</span>AI-functies en limieten</h2>
       <ul>
         <li>Kori, online herkenning van eten, voedingsadvies, maaltijdplannen en overzichten gebruiken generatieve AI. De uitkomsten worden automatisch gemaakt, kunnen onjuist zijn en geven niet onze mening weer. Controleer ze voordat je erop vertrouwt, en controleer elke maaltijd die de AI aan je dagboek toevoegt.</li>
         <li>AI-functies hebben daglimieten die afhangen van je abonnement (Free of Plus). De limieten houden de Dienst eerlijk en betaalbaar en kunnen veranderen; de huidige limieten staan in de app.</li>
-        <li>Met het Free-abonnement kun je mogelijk een optionele advertentie met beloning bekijken voor extra gebruik. Beloningen hebben geen geldwaarde en zijn niet overdraagbaar.</li>
         <li>Gebruik AI-functies niet om medische diagnoses te krijgen, schadelijke content te maken of de onderliggende prompts of modellen te achterhalen.</li>
       </ul>`,
   "t.content": `
@@ -231,7 +227,7 @@
       </ul>`,
   "t.third": `
       <h2><span class="num">9.</span>Diensten en gegevens van derden</h2>
-      <p>De Dienst werkt samen met diensten van derden zoals Apple Gezondheid, Log in met Apple, Inloggen met Google, Google AdMob en Google Gemini. Op het gebruik daarvan zijn hun eigen voorwaarden en privacybeleid van toepassing. Sommige productgegevens komen van <a href="https://world.openfoodfacts.org" target="_blank" rel="noopener">Open Food Facts</a>, beschikbaar onder de Open Database License; voedingsgegevens van derden worden geleverd zoals ze zijn en kunnen fouten bevatten. Links naar externe websites zijn er voor het gemak; we zijn niet verantwoordelijk voor de inhoud ervan.</p>`,
+      <p>De Dienst werkt samen met diensten van derden zoals Apple Gezondheid, Log in met Apple, Inloggen met Google en Google Gemini. Op het gebruik daarvan zijn hun eigen voorwaarden en privacybeleid van toepassing. Sommige productgegevens komen van <a href="https://world.openfoodfacts.org" target="_blank" rel="noopener">Open Food Facts</a>, beschikbaar onder de Open Database License; voedingsgegevens van derden worden geleverd zoals ze zijn en kunnen fouten bevatten. Links naar externe websites zijn er voor het gemak; we zijn niet verantwoordelijk voor de inhoud ervan.</p>`,
   "t.ip": `
       <h2><span class="num">10.</span>Ons intellectueel eigendom</h2>
       <p>De Dienst — inclusief de app, het ontwerp, het personage Kori, logo’s, onze samengestelde voedingsdatabase, teksten en software — is eigendom van ons of onze licentiegevers en wettelijk beschermd. We geven je een persoonlijke, niet-exclusieve, niet-overdraagbare en herroepbare licentie om de app te gebruiken op Apple-apparaten die je bezit of beheert, voor je eigen niet-commerciële gebruik, volgens deze Voorwaarden. Feedback die je ons stuurt, mogen we vrij gebruiken om Calokra te verbeteren.</p>`,

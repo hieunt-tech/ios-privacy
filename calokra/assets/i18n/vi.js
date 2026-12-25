@@ -36,7 +36,7 @@
   "p.who": `
       <h2><span class="num">1.</span>Chúng tôi là ai</h2>
       <p>Calokra (“Calokra”, “chúng tôi”) là ứng dụng nhật ký calo, dinh dưỡng, nước uống, nhịn ăn và cân nặng trên iPhone, do một nhà phát triển độc lập xây dựng và vận hành. Chính sách này áp dụng cho ứng dụng Calokra trên iOS, các widget và máy chủ Calokra phục vụ tài khoản, đồng bộ và tính năng AI. Chúng tôi là bên kiểm soát dữ liệu cá nhân được mô tả tại đây.</p>
-      <p>Bạn có thể dùng nhật ký Calokra trên iPhone mà không cần tài khoản. Chỉ cần đăng nhập với những tính năng hoạt động qua máy chủ của chúng tôi như đồng bộ, Kori — huấn luyện viên AI, nhận diện món bằng AI online, kết nối với người thương và Calokra Plus gắn với tài khoản.</p>`,
+      <p>Bạn cần có tài khoản để dùng Calokra. Tài khoản giúp lưu nhật ký qua máy chủ của chúng tôi và được dùng cho đồng bộ, Kori — huấn luyện viên AI, nhận diện món bằng AI online, kết nối với người thương và Calokra Plus.</p>`,
   "p.provide": `
       <h2><span class="num">2.</span>Thông tin bạn cung cấp</h2>
       <ul>
@@ -62,7 +62,7 @@
       <ul>
         <li><strong>Giọng nói.</strong> Lời nói được chuyển thành chữ ngay trên iPhone bằng nhận diện giọng nói trên máy của Apple, hoặc một mô hình giọng nói tuỳ chọn được tải về máy một lần. Bản ghi âm không được gửi tới Calokra.</li>
         <li><strong>Máy ảnh và mã vạch.</strong> Khung xem máy ảnh và nhận diện món trên máy chạy cục bộ. Khi quét mã vạch, chỉ mã sản phẩm được gửi tới Open Food Facts để tra cứu.</li>
-        <li><strong>Nhật ký trên máy.</strong> Nhật ký được lưu trong vùng lưu trữ riêng của app. Nếu bạn không đăng nhập, dữ liệu chỉ nằm trên thiết bị. Bạn có thể xuất CSV hoặc xoá bất cứ lúc nào trong <em>Hồ sơ ▸ Quyền riêng tư</em>.</li>
+        <li><strong>Nhật ký trên máy.</strong> Nhật ký được lưu trong vùng lưu trữ riêng của app và, khi bật đồng bộ, cả trong tài khoản của bạn. Bạn có thể xuất CSV hoặc xoá nhật ký khỏi iPhone bất cứ lúc nào trong <em>Hồ sơ ▸ Quyền riêng tư</em>.</li>
       </ul>`,
   "p.use": `
       <h2><span class="num">5.</span>Cách chúng tôi sử dụng thông tin</h2>
@@ -75,13 +75,14 @@
         <li>Bảo đảm an toàn cho Calokra, ngăn gian lận, lạm dụng và tuân thủ pháp luật.</li>
         <li>Hiểu cách ứng dụng được dùng ở dạng tổng hợp để cải thiện sản phẩm.</li>
       </ul>
-      <p>Khi áp dụng các luật bảo vệ dữ liệu như GDPR hay Nghị định 13/2023/NĐ-CP của Việt Nam, chúng tôi dựa trên: thực hiện hợp đồng với bạn (cung cấp tính năng bạn dùng); sự đồng ý của bạn (ví dụ truy cập Apple Health, thông báo, gửi ảnh món tới AI online và quảng cáo cá nhân hoá khi luật yêu cầu) — bạn có thể rút lại bất cứ lúc nào; lợi ích chính đáng (bảo mật, chống lạm dụng, cải thiện app); và nghĩa vụ pháp lý.</p>
+      <p>Khi áp dụng các luật bảo vệ dữ liệu như GDPR hay Nghị định 13/2023/NĐ-CP của Việt Nam, chúng tôi dựa trên: thực hiện hợp đồng với bạn (cung cấp tính năng bạn dùng); sự đồng ý của bạn (ví dụ truy cập Apple Health, thông báo, và cho phép Google Gemini xử lý dữ liệu) — bạn có thể rút lại bất cứ lúc nào; lợi ích chính đáng (bảo mật, chống lạm dụng, cải thiện app); và nghĩa vụ pháp lý.</p>
       <p>Chúng tôi <strong>không</strong> bán dữ liệu cá nhân của bạn và không dùng nhật ký hay dữ liệu sức khoẻ để xây dựng hồ sơ quảng cáo.</p>`,
   "p.health": `
       <h2><span class="num">6.</span>Apple Health</h2>
-      <p>Khi bạn cho phép, Calokra có thể <strong>đọc</strong> bài tập, năng lượng vận động, bước chân và cân nặng từ Apple Health, và <strong>ghi</strong> calo, chất dinh dưỡng, nước uống và cân nặng theo lựa chọn của bạn. Bạn quyết định chính xác loại dữ liệu nào được chia sẻ và có thể thay đổi bất cứ lúc nào trong app Sức khoẻ hoặc Cài đặt iOS.</p>
+      <p>Khi bạn cho phép, Calokra có thể <strong>đọc</strong> bài tập, năng lượng vận động, năng lượng khi nghỉ, bước chân, giấc ngủ, chiều cao và cân nặng từ Apple Health, và <strong>ghi</strong> calo, chất dinh dưỡng, nước uống và cân nặng theo lựa chọn của bạn. Bạn quyết định chính xác loại dữ liệu nào được chia sẻ và có thể thay đổi bất cứ lúc nào trong app Sức khoẻ hoặc Cài đặt iOS. Chiều cao và năng lượng khi nghỉ chỉ được đọc khi bạn thiết lập kế hoạch.</p>
       <ul>
         <li>Bài tập và cân nặng nhập từ Apple Health trở thành mục trong nhật ký Calokra và, nếu bạn đăng nhập, được đồng bộ vào tài khoản như các mục nhật ký khác để hiển thị trong xu hướng và trong ngữ cảnh của Kori.</li>
+        <li>Nếu bạn cho phép AI xử lý, các bài tập và cân nặng liên quan nằm trong dữ liệu nhật ký được gửi tới Google Gemini (xem mục 7).</li>
         <li>Chúng tôi không bao giờ dùng thông tin từ Apple Health cho quảng cáo, tiếp thị hay khai thác dữ liệu, không bao giờ bán và không chia sẻ cho bên thứ ba, ngoại trừ các nhà cung cấp dịch vụ giúp vận hành Calokra theo điều kiện trong chính sách này.</li>
       </ul>`,
   "p.ai": `
@@ -89,14 +90,15 @@
       <p>Một số tính năng dùng AI tạo sinh. Khi bạn sử dụng, thông tin cần thiết được gửi qua kết nối mã hoá tới máy chủ Calokra và xử lý bằng Gemini API của Google:</p>
       <ul>
         <li><strong>Nhận diện món online:</strong> ảnh món bạn chọn và mô tả, nếu bạn thêm.</li>
-        <li><strong>Kori, tư vấn món và tổng kết:</strong> tin nhắn của bạn cùng ngữ cảnh liên quan từ hồ sơ và nhật ký — ví dụ mục tiêu, các bữa hôm nay và gần đây, nước uống, vận động và xu hướng cân nặng — để câu trả lời phù hợp với bạn.</li>
+        <li><strong>Kori, tư vấn món, phân tích tiến độ và tổng kết:</strong> tin nhắn của bạn, các tin nhắn gần đây và ghi chú của Kori về bạn, cùng ngữ cảnh liên quan từ hồ sơ và nhật ký — như tên, mục tiêu, chế độ ăn, dị ứng, bữa ăn, nước uống, nhịn ăn, vận động và cân nặng, gồm cả bài tập và cân nặng nhập từ Apple Health — để câu trả lời phù hợp với bạn.</li>
       </ul>
+      <p><strong>Sự cho phép của bạn.</strong> Calokra xin phép bạn trước khi gửi dữ liệu tới Google Gemini lần đầu tiên. Nếu bạn không đồng ý, không có gì được gửi đi và bạn vẫn có thể ghi món, dùng nhật ký. Bạn có thể rút lại sự cho phép bất cứ lúc nào trong <em>Hồ sơ ▸ Quyền riêng tư</em>.</p>
       <p>Google xử lý dữ liệu này với vai trò nhà cung cấp dịch vụ của chúng tôi theo điều khoản API của Google. Chúng tôi chỉ gửi những gì mỗi tính năng cần và không gửi kèm email của bạn. Câu trả lời của AI có thể sai hoặc thiếu; vui lòng đọc <a href="terms.html#medical">lưu ý về sức khoẻ</a> trong Điều khoản sử dụng.</p>`,
   "p.share": `
       <h2><span class="num">8.</span>Chúng tôi chia sẻ với ai</h2>
       <p>Chúng tôi chỉ chia sẻ dữ liệu cá nhân như mô tả dưới đây:</p>
       <ul>
-        <li><strong>Nhà cung cấp dịch vụ</strong> xử lý dữ liệu thay mặt và theo chỉ dẫn của chúng tôi: nhà cung cấp máy chủ đám mây và cơ sở dữ liệu; kho lưu trữ tương thích S3 cho ảnh; Google (Firebase Analytics, Remote Config và App Check, Đăng nhập Google, Gemini API và AdMob); Apple (Đăng nhập bằng Apple, mua hàng App Store, thông báo đẩy); và nhà cung cấp gửi email cho mã xác minh và email dịch vụ.</li>
+        <li><strong>Nhà cung cấp dịch vụ</strong> xử lý dữ liệu thay mặt và theo chỉ dẫn của chúng tôi: nhà cung cấp máy chủ đám mây và cơ sở dữ liệu; kho lưu trữ tương thích S3 cho ảnh; Google (Firebase Analytics, Remote Config và App Check, Đăng nhập Google và Gemini API); Apple (Đăng nhập bằng Apple, mua hàng App Store, thông báo đẩy); và nhà cung cấp gửi email cho mã xác minh và email dịch vụ.</li>
         <li><strong>Open Food Facts</strong>, chỉ nhận mã vạch bạn quét.</li>
         <li><strong>Người thương của bạn</strong>, nếu hai bạn kết nối. Họ chỉ thấy các mục bạn bật — như trạng thái, calo, bữa ăn, ảnh món, nước uống hay nhịn ăn — và tất cả đều tắt cho tới khi bạn bật. Bạn có thể thay đổi hoặc huỷ kết nối bất cứ lúc nào.</li>
         <li><strong>Lý do pháp lý và an toàn</strong>, khi pháp luật hoặc yêu cầu hợp pháp đòi hỏi, hoặc để bảo vệ quyền, sự an toàn và bảo mật của người dùng và người khác.</li>
@@ -104,12 +106,7 @@
       </ul>`,
   "p.ads": `
       <h2><span class="num">9.</span>Quảng cáo</h2>
-      <p>Calokra có thể cung cấp quảng cáo có thưởng tuỳ chọn — ví dụ để mở thêm lượt hỏi Kori trên gói Free. Quảng cáo do Google AdMob cung cấp; AdMob có thể thu thập thông tin thiết bị và sử dụng như địa chỉ IP và tương tác với quảng cáo theo <a href="https://policies.google.com/technologies/ads?hl=vi" target="_blank" rel="noopener">chính sách của Google</a>.</p>
-      <ul>
-        <li>Calokra không xin quyền Theo dõi minh bạch ứng dụng (ATT), vì vậy AdMob không nhận được mã định danh quảng cáo (IDFA) qua ứng dụng của chúng tôi.</li>
-        <li>Khi luật yêu cầu (ví dụ tại EEA, Vương quốc Anh và Thuỵ Sĩ), chúng tôi xin sự đồng ý của bạn bằng biểu mẫu của Google. Bạn có thể xem lại lựa chọn trong <em>Hồ sơ ▸ Quyền riêng tư ▸ Quyền riêng tư quảng cáo</em>.</li>
-        <li>Không có dữ liệu nhật ký, hồ sơ hay sức khoẻ nào được chia sẻ cho mạng quảng cáo.</li>
-      </ul>`,
+      <p>Calokra không hiển thị quảng cáo và không chứa SDK quảng cáo. Chúng tôi không chia sẻ dữ liệu nhật ký, hồ sơ hay sức khoẻ của bạn cho mạng quảng cáo và không theo dõi bạn trên ứng dụng hay trang web của công ty khác.</p>`,
   "p.perm": `
         <h2><span class="num">10.</span>Quyền truy cập</h2>
         <p>Calokra chỉ hỏi khi bạn dùng tính năng cần đến quyền đó. Bạn có thể thay đổi bất cứ lúc nào trong Cài đặt iOS.</p>`,
@@ -140,7 +137,7 @@
         <li><strong>Truy cập và xuất dữ liệu:</strong> xuất nhật ký dạng CSV trong <em>Hồ sơ ▸ Quyền riêng tư</em>, hoặc yêu cầu chúng tôi gửi bản sao dữ liệu tài khoản.</li>
         <li><strong>Chỉnh sửa:</strong> sửa hồ sơ và các mục nhật ký ngay trong app.</li>
         <li><strong>Xoá:</strong> xoá tài khoản trong <em>Hồ sơ ▸ Tài khoản ▸ Xóa tài khoản</em>, hoặc xoá nhật ký trên iPhone trong <em>Hồ sơ ▸ Quyền riêng tư</em>.</li>
-        <li><strong>Rút lại đồng ý:</strong> tắt Apple Health, máy ảnh, micrô hoặc thông báo trong Cài đặt iOS, thay đổi lựa chọn quyền riêng tư quảng cáo, hoặc ngừng dùng tính năng AI online.</li>
+        <li><strong>Rút lại đồng ý:</strong> tắt Apple Health, máy ảnh, micrô hoặc thông báo trong Cài đặt iOS, hoặc tắt quyền xử lý của Google Gemini trong <em>Hồ sơ ▸ Quyền riêng tư</em>.</li>
         <li><strong>Các quyền khác:</strong> tuỳ nơi bạn sống, bạn còn có quyền phản đối hoặc hạn chế xử lý, quyền chuyển dữ liệu và quyền khiếu nại tới cơ quan bảo vệ dữ liệu.</li>
       </ul>
       <p>Để gửi yêu cầu, hãy email cho chúng tôi từ địa chỉ gắn với tài khoản. Chúng tôi sẽ phản hồi trong thời hạn pháp luật quy định, thường trong vòng 30 ngày.</p>`,
@@ -164,7 +161,7 @@
         <li><a href="#medical">Lưu ý về sức khoẻ</a></li>
         <li><a href="#account">Điều kiện sử dụng và tài khoản</a></li>
         <li><a href="#plus">Gói đăng ký Calokra Plus</a></li>
-        <li><a href="#ai">Tính năng AI, giới hạn và quảng cáo</a></li>
+        <li><a href="#ai">Tính năng AI và giới hạn</a></li>
         <li><a href="#content">Nội dung của bạn</a></li>
         <li><a href="#partner">Kết nối người thương</a></li>
         <li><a href="#use">Quy tắc sử dụng</a></li>
@@ -191,7 +188,7 @@
       <h2><span class="num">3.</span>Điều kiện sử dụng và tài khoản</h2>
       <ul>
         <li>Bạn phải từ 13 tuổi trở lên để dùng Calokra. Nếu bạn dưới 18 tuổi, hoặc chưa đủ tuổi thành niên theo luật nơi bạn sống, bạn chỉ được dùng khi có sự cho phép và theo dõi của cha mẹ hoặc người giám hộ.</li>
-        <li>Một số tính năng cần tài khoản, tạo bằng email và mật khẩu, Đăng nhập bằng Apple hoặc Google. Hãy cung cấp thông tin chính xác, giữ mật khẩu an toàn và báo cho chúng tôi nếu nghi ngờ có truy cập trái phép. Bạn chịu trách nhiệm về hoạt động trên tài khoản của mình.</li>
+        <li>Bạn cần có tài khoản để dùng Calokra, tạo bằng email và mật khẩu, Đăng nhập bằng Apple hoặc Google. Hãy cung cấp thông tin chính xác, giữ mật khẩu an toàn và báo cho chúng tôi nếu nghi ngờ có truy cập trái phép. Bạn chịu trách nhiệm về hoạt động trên tài khoản của mình.</li>
         <li>Bạn có thể xoá tài khoản bất cứ lúc nào trong <em>Hồ sơ ▸ Tài khoản ▸ Xóa tài khoản</em>. Xoá tài khoản không tự huỷ gói đăng ký trên App Store — xem mục 4.</li>
       </ul>`,
   "t.plus": `
@@ -205,11 +202,10 @@
         <li>Dùng <em>Khôi phục giao dịch</em> để mở Plus trên thiết bị mới hoặc sau khi cài lại app. Nếu giá thay đổi, chúng tôi sẽ thông báo theo quy định của Apple và pháp luật hiện hành.</li>
       </ul>`,
   "t.ai": `
-      <h2><span class="num">5.</span>Tính năng AI, giới hạn và quảng cáo</h2>
+      <h2><span class="num">5.</span>Tính năng AI và giới hạn</h2>
       <ul>
         <li>Kori, nhận diện món online, tư vấn món, thực đơn và tổng kết dùng AI tạo sinh. Nội dung được tạo tự động, có thể sai và không phản ánh quan điểm của chúng tôi. Hãy xem lại trước khi dựa vào, và kiểm tra các bữa AI thêm vào nhật ký.</li>
         <li>Tính năng AI có giới hạn hằng ngày tuỳ theo gói (Free hoặc Plus). Giới hạn giúp Dịch vụ công bằng và bền vững, có thể thay đổi; giới hạn hiện tại được hiển thị trong app.</li>
-        <li>Trên gói Free, bạn có thể xem quảng cáo có thưởng (không bắt buộc) để nhận thêm lượt dùng. Phần thưởng không có giá trị quy đổi thành tiền và không chuyển nhượng được.</li>
         <li>Không dùng tính năng AI để xin chẩn đoán y khoa, tạo nội dung gây hại, hoặc cố trích xuất prompt hay mô hình bên dưới.</li>
       </ul>`,
   "t.content": `
@@ -231,7 +227,7 @@
       </ul>`,
   "t.third": `
       <h2><span class="num">9.</span>Dịch vụ và dữ liệu bên thứ ba</h2>
-      <p>Dịch vụ hoạt động cùng các dịch vụ bên thứ ba như Apple Health, Đăng nhập bằng Apple, Đăng nhập Google, Google AdMob và Google Gemini. Việc bạn dùng các dịch vụ này tuân theo điều khoản và chính sách quyền riêng tư của họ. Một phần dữ liệu sản phẩm lấy từ <a href="https://world.openfoodfacts.org" target="_blank" rel="noopener">Open Food Facts</a> theo giấy phép Open Database License; dữ liệu món ăn từ bên thứ ba được cung cấp nguyên trạng và có thể có sai sót. Liên kết tới trang web bên ngoài chỉ để tiện tham khảo và chúng tôi không chịu trách nhiệm về nội dung của chúng.</p>`,
+      <p>Dịch vụ hoạt động cùng các dịch vụ bên thứ ba như Apple Health, Đăng nhập bằng Apple, Đăng nhập Google và Google Gemini. Việc bạn dùng các dịch vụ này tuân theo điều khoản và chính sách quyền riêng tư của họ. Một phần dữ liệu sản phẩm lấy từ <a href="https://world.openfoodfacts.org" target="_blank" rel="noopener">Open Food Facts</a> theo giấy phép Open Database License; dữ liệu món ăn từ bên thứ ba được cung cấp nguyên trạng và có thể có sai sót. Liên kết tới trang web bên ngoài chỉ để tiện tham khảo và chúng tôi không chịu trách nhiệm về nội dung của chúng.</p>`,
   "t.ip": `
       <h2><span class="num">10.</span>Quyền sở hữu trí tuệ</h2>
       <p>Dịch vụ — gồm ứng dụng, thiết kế, nhân vật Kori, logo, cơ sở dữ liệu món ăn do chúng tôi biên soạn, văn bản và phần mềm — thuộc sở hữu của chúng tôi hoặc bên cấp phép và được pháp luật bảo hộ. Chúng tôi cấp cho bạn quyền cá nhân, không độc quyền, không chuyển nhượng và có thể thu hồi để dùng app trên thiết bị Apple bạn sở hữu hoặc kiểm soát, cho mục đích cá nhân phi thương mại, theo Điều khoản này. Góp ý bạn gửi có thể được chúng tôi tự do sử dụng để cải thiện Calokra.</p>`,

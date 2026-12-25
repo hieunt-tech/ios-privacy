@@ -36,7 +36,7 @@
   "p.who": `
       <h2><span class="num">1.</span>Qui sommes-nous</h2>
       <p>Calokra (« Calokra », « nous ») est un journal des calories, de la nutrition, de l’eau, du jeûne et du poids pour iPhone, développé et exploité par un développeur indépendant. Cette politique couvre l’app Calokra pour iOS, ses widgets et les serveurs Calokra qui assurent les comptes, la synchronisation et les fonctions d’IA. Nous sommes responsables du traitement des données personnelles décrites ici.</p>
-      <p>Vous pouvez utiliser le journal Calokra sur votre iPhone sans compte. La connexion n’est nécessaire que pour les fonctions qui passent par nos serveurs, comme la synchronisation, Kori le coach IA, la reconnaissance des aliments par IA en ligne, la connexion avec votre partenaire et Calokra Plus sur votre compte.</p>`,
+      <p>Vous avez besoin d’un compte pour utiliser Calokra. Il garde votre journal disponible via nos serveurs et sert à la synchronisation, à Kori le coach IA, à la reconnaissance des aliments par IA en ligne, à la connexion avec votre partenaire et à Calokra Plus.</p>`,
   "p.provide": `
       <h2><span class="num">2.</span>Informations que vous fournissez</h2>
       <ul>
@@ -62,7 +62,7 @@
       <ul>
         <li><strong>Voix.</strong> La parole est convertie en texte sur votre iPhone grâce à la reconnaissance vocale sur l’appareil d’Apple, ou à un modèle vocal facultatif téléchargé une seule fois sur votre appareil. Les enregistrements audio ne sont pas envoyés à Calokra.</li>
         <li><strong>Appareil photo et codes-barres.</strong> L’aperçu de l’appareil photo et la reconnaissance des aliments sur l’appareil fonctionnent localement. Lorsque vous scannez un code-barres, seul le numéro du produit est envoyé à Open Food Facts pour le rechercher.</li>
-        <li><strong>Journal local.</strong> Votre journal est stocké dans l’espace privé de l’app. Si vous n’êtes pas connecté, il reste uniquement sur votre appareil. Vous pouvez l’exporter en CSV ou l’effacer à tout moment dans <em>Profil ▸ Confidentialité</em>.</li>
+        <li><strong>Journal local.</strong> Votre journal est stocké dans l’espace privé de l’app et, lorsque la synchronisation est activée, également dans votre compte. Vous pouvez l’exporter en CSV ou l’effacer de votre iPhone à tout moment dans <em>Profil ▸ Confidentialité</em>.</li>
       </ul>`,
   "p.use": `
       <h2><span class="num">5.</span>Utilisation des informations</h2>
@@ -75,13 +75,14 @@
         <li>Assurer la sécurité de Calokra, prévenir la fraude et les abus, et respecter la loi.</li>
         <li>Comprendre, de façon agrégée, comment l’app est utilisée et l’améliorer.</li>
       </ul>
-      <p>Lorsque des lois sur la protection des données comme le RGPD ou le décret vietnamien 13/2023/ND-CP s’appliquent, nous nous fondons sur : l’exécution de notre contrat avec vous (fournir les fonctions que vous utilisez) ; votre consentement (par exemple pour l’accès à Apple Santé, les notifications, l’envoi de photos de repas à l’IA en ligne et, si nécessaire, la publicité personnalisée), que vous pouvez retirer à tout moment ; nos intérêts légitimes (sécurité, prévention des abus, amélioration de l’app) ; et nos obligations légales.</p>
+      <p>Lorsque des lois sur la protection des données comme le RGPD ou le décret vietnamien 13/2023/ND-CP s’appliquent, nous nous fondons sur : l’exécution de notre contrat avec vous (fournir les fonctions que vous utilisez) ; votre consentement (par exemple pour l’accès à Apple Santé, les notifications, et le traitement par l’IA Google Gemini), que vous pouvez retirer à tout moment ; nos intérêts légitimes (sécurité, prévention des abus, amélioration de l’app) ; et nos obligations légales.</p>
       <p>Nous ne vendons <strong>pas</strong> vos données personnelles et n’utilisons pas votre journal ni vos données de santé pour créer des profils publicitaires.</p>`,
   "p.health": `
       <h2><span class="num">6.</span>Apple Santé</h2>
-      <p>Avec votre autorisation, Calokra peut <strong>lire</strong> les entraînements, l’énergie active, les pas et le poids depuis Apple Santé, et y <strong>écrire</strong> les calories, nutriments, eau et poids que vous choisissez. Vous décidez exactement quels types de données sont partagés et pouvez modifier ce choix à tout moment dans l’app Santé ou les Réglages d’iOS.</p>
+      <p>Avec votre autorisation, Calokra peut <strong>lire</strong> les entraînements, l’énergie active, l’énergie au repos, les pas, le sommeil, la taille et le poids depuis Apple Santé, et y <strong>écrire</strong> les calories, nutriments, eau et poids que vous choisissez. Vous décidez exactement quels types de données sont partagés et pouvez modifier ce choix à tout moment dans l’app Santé ou les Réglages d’iOS. La taille et l’énergie au repos ne sont lues que lorsque vous configurez votre plan.</p>
       <ul>
         <li>Les entraînements et le poids importés d’Apple Santé deviennent des entrées de votre journal Calokra et, si vous êtes connecté, se synchronisent avec votre compte comme les autres entrées afin d’apparaître dans vos tendances et dans le contexte de Kori.</li>
+        <li>Si vous autorisez le traitement par l’IA, les entraînements et le poids pertinents font partie des données du journal envoyées à Google Gemini (voir section 7).</li>
         <li>Nous n’utilisons jamais les informations d’Apple Santé à des fins de publicité, de marketing ou d’exploration de données, ne les vendons jamais et ne les partageons jamais avec des tiers, sauf avec les prestataires qui nous aident à exploiter Calokra dans les conditions de cette politique.</li>
       </ul>`,
   "p.ai": `
@@ -89,14 +90,15 @@
       <p>Certaines fonctions reposent sur l’IA générative. Lorsque vous les utilisez, les informations nécessaires sont envoyées via une connexion chiffrée aux serveurs Calokra et traitées avec l’API Gemini de Google :</p>
       <ul>
         <li><strong>Reconnaissance des aliments en ligne :</strong> la photo de repas choisie et, si vous en ajoutez une, une description.</li>
-        <li><strong>Kori, conseils alimentaires et bilans :</strong> votre message et le contexte pertinent de votre profil et de votre journal — par exemple vos objectifs, les repas du jour et récents, l’eau, l’activité et l’évolution du poids — pour des réponses adaptées.</li>
+        <li><strong>Kori, conseils alimentaires, analyse des progrès et bilans :</strong> votre message, les messages récents et les notes de Kori à votre sujet, ainsi que le contexte pertinent de votre profil et de votre journal — par exemple votre nom, vos objectifs, votre régime, vos allergies, vos repas, l’eau, le jeûne, l’activité et le poids, y compris les entraînements et le poids importés d’Apple Santé — pour des réponses adaptées.</li>
       </ul>
+      <p><strong>Votre autorisation.</strong> Calokra vous demande votre autorisation avant le premier envoi de données à Google Gemini. Si vous refusez, rien n’est envoyé et vous pouvez toujours enregistrer vos repas et utiliser votre journal. Vous pouvez retirer votre autorisation à tout moment dans <em>Profil ▸ Confidentialité</em>.</p>
       <p>Google traite ces données en tant que prestataire, selon ses conditions d’API. Nous n’envoyons que ce dont chaque fonction a besoin et n’incluons pas votre adresse e-mail. Les réponses de l’IA peuvent être fausses ou incomplètes ; lisez l’<a href="terms.html#medical">avertissement santé</a> de nos Conditions d’utilisation.</p>`,
   "p.share": `
       <h2><span class="num">8.</span>Avec qui nous partageons</h2>
       <p>Nous ne partageons des données personnelles que dans les cas décrits ici :</p>
       <ul>
-        <li><strong>Prestataires</strong> qui traitent les données pour notre compte et uniquement sur nos instructions : hébergement cloud et bases de données ; stockage compatible S3 pour les photos ; Google (Firebase Analytics, Remote Config et App Check, connexion Google, API Gemini et AdMob) ; Apple (« Se connecter avec Apple », achats App Store, notifications push) ; et un service d’envoi d’e-mails pour la vérification et les e-mails de service.</li>
+        <li><strong>Prestataires</strong> qui traitent les données pour notre compte et uniquement sur nos instructions : hébergement cloud et bases de données ; stockage compatible S3 pour les photos ; Google (Firebase Analytics, Remote Config et App Check, connexion Google et API Gemini) ; Apple (« Se connecter avec Apple », achats App Store, notifications push) ; et un service d’envoi d’e-mails pour la vérification et les e-mails de service.</li>
         <li><strong>Open Food Facts</strong>, qui ne reçoit que le numéro du code-barres scanné.</li>
         <li><strong>Votre partenaire</strong>, si vous êtes connectés. Il ou elle ne voit que les catégories que vous activez — statut, calories, repas, photos de repas, eau ou jeûne — et toutes sont désactivées jusqu’à ce que vous les activiez. Vous pouvez les modifier ou vous déconnecter à tout moment.</li>
         <li><strong>Raisons juridiques et de sécurité</strong>, lorsque la loi ou une demande légale valable l’exige, ou pour protéger les droits, la sûreté et la sécurité de nos utilisateurs ou d’autres personnes.</li>
@@ -104,12 +106,7 @@
       </ul>`,
   "p.ads": `
       <h2><span class="num">9.</span>Publicité</h2>
-      <p>Calokra peut proposer des publicités avec récompense facultatives — par exemple pour débloquer des questions supplémentaires à Kori avec la formule Free. Ces annonces sont diffusées par Google AdMob, qui peut collecter des informations sur l’appareil et l’utilisation, comme votre adresse IP et vos interactions avec les annonces, conformément aux <a href="https://policies.google.com/technologies/ads?hl=fr" target="_blank" rel="noopener">règles de Google</a>.</p>
-      <ul>
-        <li>Calokra ne demande pas l’autorisation de transparence du suivi des apps ; l’identifiant publicitaire (IDFA) n’est donc pas accessible à AdMob via notre app.</li>
-        <li>Lorsque c’est requis (par exemple dans l’EEE, au Royaume-Uni et en Suisse), nous recueillons votre consentement via le formulaire de Google. Vous pouvez revoir votre choix dans <em>Profil ▸ Confidentialité ▸ Confidentialité publicitaire</em>.</li>
-        <li>Aucune donnée de journal, de profil ou de santé n’est partagée avec des réseaux publicitaires.</li>
-      </ul>`,
+      <p>Calokra n’affiche pas de publicité et ne contient aucun SDK publicitaire. Nous ne partageons pas les données de votre journal, de votre profil ou de votre santé avec des réseaux publicitaires et ne vous suivons pas dans les apps et sites web d’autres entreprises.</p>`,
   "p.perm": `
         <h2><span class="num">10.</span>Autorisations</h2>
         <p>Calokra ne demande une autorisation que lorsque vous utilisez une fonction qui en a besoin. Vous pouvez modifier chaque choix dans les Réglages d’iOS.</p>`,
@@ -140,7 +137,7 @@
         <li><strong>Accès et export :</strong> exportez votre journal en CSV dans <em>Profil ▸ Confidentialité</em>, ou demandez-nous une copie des données de votre compte.</li>
         <li><strong>Rectification :</strong> modifiez votre profil et vos entrées de journal dans l’app.</li>
         <li><strong>Suppression :</strong> supprimez votre compte dans <em>Profil ▸ Compte ▸ Supprimer le compte</em>, ou effacez le journal de votre iPhone dans <em>Profil ▸ Confidentialité</em>.</li>
-        <li><strong>Retrait du consentement :</strong> désactivez Apple Santé, l’appareil photo, le micro ou les notifications dans les Réglages d’iOS, modifiez votre choix de confidentialité publicitaire ou cessez d’utiliser les fonctions d’IA en ligne.</li>
+        <li><strong>Retrait du consentement :</strong> désactivez Apple Santé, l’appareil photo, le micro ou les notifications dans les Réglages d’iOS, ou désactivez le traitement par Google Gemini dans <em>Profil ▸ Confidentialité</em>.</li>
         <li><strong>Autres droits :</strong> selon votre lieu de résidence, vous pouvez aussi vous opposer au traitement ou le limiter, demander la portabilité de vos données et introduire une réclamation auprès de votre autorité de protection des données.</li>
       </ul>
       <p>Pour toute demande, écrivez-nous depuis l’adresse e-mail de votre compte. Nous répondrons dans le délai prévu par la loi, généralement sous 30 jours.</p>`,
@@ -164,7 +161,7 @@
         <li><a href="#medical">Avertissement santé</a></li>
         <li><a href="#account">Conditions d’accès et compte</a></li>
         <li><a href="#plus">Abonnements Calokra Plus</a></li>
-        <li><a href="#ai">Fonctions d’IA, limites et publicité</a></li>
+        <li><a href="#ai">Fonctions d’IA et limites</a></li>
         <li><a href="#content">Votre contenu</a></li>
         <li><a href="#partner">Connexion avec un partenaire</a></li>
         <li><a href="#use">Utilisation acceptable</a></li>
@@ -191,7 +188,7 @@
       <h2><span class="num">3.</span>Conditions d’accès et compte</h2>
       <ul>
         <li>Vous devez avoir au moins 13 ans pour utiliser Calokra. Si vous avez moins de 18 ans, ou n’avez pas atteint la majorité là où vous vivez, vous ne pouvez l’utiliser qu’avec l’autorisation et l’implication d’un parent ou d’un tuteur.</li>
-        <li>Certaines fonctions nécessitent un compte, créé avec un e-mail et un mot de passe, « Se connecter avec Apple » ou Google. Fournissez des informations exactes, protégez votre mot de passe et prévenez-nous si vous soupçonnez un accès non autorisé. Vous êtes responsable de l’activité de votre compte.</li>
+        <li>Calokra nécessite un compte, créé avec un e-mail et un mot de passe, « Se connecter avec Apple » ou Google. Fournissez des informations exactes, protégez votre mot de passe et prévenez-nous si vous soupçonnez un accès non autorisé. Vous êtes responsable de l’activité de votre compte.</li>
         <li>Vous pouvez supprimer votre compte à tout moment dans <em>Profil ▸ Compte ▸ Supprimer le compte</em>. La suppression du compte n’annule pas un abonnement App Store — voir la section 4.</li>
       </ul>`,
   "t.plus": `
@@ -205,11 +202,10 @@
         <li>Utilisez <em>Restaurer les achats</em> pour retrouver Plus sur un nouvel appareil ou après une réinstallation. En cas de changement de prix, nous vous en informerons comme l’exigent Apple et la loi applicable.</li>
       </ul>`,
   "t.ai": `
-      <h2><span class="num">5.</span>Fonctions d’IA, limites et publicité</h2>
+      <h2><span class="num">5.</span>Fonctions d’IA et limites</h2>
       <ul>
         <li>Kori, la reconnaissance des aliments en ligne, les conseils alimentaires, les plans de repas et les bilans utilisent l’IA générative. Les résultats sont produits automatiquement, peuvent être erronés et ne reflètent pas notre opinion. Vérifiez-les avant de vous y fier, ainsi que tout repas que l’IA ajoute à votre journal.</li>
         <li>Les fonctions d’IA sont soumises à des limites quotidiennes selon votre formule (Free ou Plus). Ces limites garantissent un Service équitable et abordable et peuvent évoluer ; les limites actuelles sont indiquées dans l’app.</li>
-        <li>Avec la formule Free, vous pouvez éventuellement regarder une publicité avec récompense facultative pour obtenir des utilisations supplémentaires. Les récompenses n’ont aucune valeur monétaire et ne sont pas transférables.</li>
         <li>N’utilisez pas les fonctions d’IA pour obtenir un diagnostic médical, générer du contenu nuisible ou tenter d’extraire les prompts ou modèles sous-jacents.</li>
       </ul>`,
   "t.content": `
@@ -231,7 +227,7 @@
       </ul>`,
   "t.third": `
       <h2><span class="num">9.</span>Services et données de tiers</h2>
-      <p>Le Service fonctionne avec des services tiers comme Apple Santé, « Se connecter avec Apple », la connexion Google, Google AdMob et Google Gemini. Leur utilisation est régie par leurs propres conditions et politiques de confidentialité. Certaines données produits proviennent d’<a href="https://world.openfoodfacts.org" target="_blank" rel="noopener">Open Food Facts</a>, disponibles sous licence Open Database License ; les données alimentaires de tiers sont fournies en l’état et peuvent contenir des erreurs. Les liens vers des sites externes sont fournis pour votre commodité et nous ne sommes pas responsables de leur contenu.</p>`,
+      <p>Le Service fonctionne avec des services tiers comme Apple Santé, « Se connecter avec Apple », la connexion Google et Google Gemini. Leur utilisation est régie par leurs propres conditions et politiques de confidentialité. Certaines données produits proviennent d’<a href="https://world.openfoodfacts.org" target="_blank" rel="noopener">Open Food Facts</a>, disponibles sous licence Open Database License ; les données alimentaires de tiers sont fournies en l’état et peuvent contenir des erreurs. Les liens vers des sites externes sont fournis pour votre commodité et nous ne sommes pas responsables de leur contenu.</p>`,
   "t.ip": `
       <h2><span class="num">10.</span>Notre propriété intellectuelle</h2>
       <p>Le Service — y compris l’app, son design, le personnage de Kori, les logos, notre base de données alimentaire compilée, les textes et les logiciels — nous appartient ou appartient à nos concédants et est protégé par la loi. Nous vous accordons une licence personnelle, non exclusive, non transférable et révocable pour utiliser l’app sur les appareils Apple que vous possédez ou contrôlez, pour votre usage personnel et non commercial, conformément à ces Conditions. Nous pouvons utiliser librement vos retours pour améliorer Calokra.</p>`,

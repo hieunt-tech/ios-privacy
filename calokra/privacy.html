@@ -81,7 +81,7 @@
     <section class="card" id="who" data-i18n-html="p.who">
       <h2><span class="num">1.</span>Who we are</h2>
       <p>Calokra (“Calokra”, “we”, “us”) is a calorie, nutrition, water, fasting and weight journal for iPhone, developed and operated by an independent developer. This policy covers the Calokra iOS app, its widgets and the Calokra servers that power accounts, sync and AI features. We are the controller of the personal data described here.</p>
-      <p>You can use Calokra’s journal on your iPhone without an account. Signing in is only needed for features that work through our servers, such as sync, Kori the AI coach, online AI food recognition, partner connection and Calokra Plus on your account.</p>
+      <p>You need an account to use Calokra. It keeps your journal available through our servers and is used for sync, Kori the AI coach, online AI food recognition, partner connection and Calokra Plus.</p>
     </section>
 
     <section class="card" id="provide" data-i18n-html="p.provide">
@@ -113,7 +113,7 @@
       <ul>
         <li><strong>Voice.</strong> Speech is turned into text on your iPhone using Apple’s on-device speech recognition, or an optional speech model that is downloaded once to your device. Audio recordings are not sent to Calokra.</li>
         <li><strong>Camera and barcodes.</strong> The camera preview and on-device food recognition run locally. When you scan a barcode, only the product number is sent to Open Food Facts to look up the product.</li>
-        <li><strong>Local journal.</strong> Your journal is stored in the app’s private storage. If you are not signed in, it stays only on your device. You can export it as CSV or delete it at any time in <em>Profile ▸ Privacy</em>.</li>
+        <li><strong>Local journal.</strong> Your journal is stored in the app’s private storage and, when sync is on, also in your account. You can export it as CSV or delete it from your iPhone at any time in <em>Profile ▸ Privacy</em>.</li>
       </ul>
     </section>
 
@@ -128,15 +128,16 @@
         <li>To keep Calokra secure, prevent fraud and abuse, and comply with the law.</li>
         <li>To understand, in aggregate, how the app is used and improve it.</li>
       </ul>
-      <p>Where data-protection laws such as the GDPR or Vietnam’s Decree 13/2023/ND-CP apply, we rely on: performing our contract with you (providing the features you use); your consent (for example Apple Health access, notifications, sending meal photos to online AI, and personalised ads where required) — which you can withdraw at any time; our legitimate interests (security, preventing abuse, improving the app); and legal obligations.</p>
+      <p>Where data-protection laws such as the GDPR or Vietnam’s Decree 13/2023/ND-CP apply, we rely on: performing our contract with you (providing the features you use); your consent (for example Apple Health access, notifications, and AI processing by Google Gemini) — which you can withdraw at any time; our legitimate interests (security, preventing abuse, improving the app); and legal obligations.</p>
       <p>We do <strong>not</strong> sell your personal data, and we do not use your journal or health data to build advertising profiles.</p>
     </section>
 
     <section class="card" id="health" data-i18n-html="p.health">
       <h2><span class="num">6.</span>Apple Health</h2>
-      <p>With your permission, Calokra can <strong>read</strong> workouts, active energy, steps and weight from Apple Health, and <strong>write</strong> the calories, nutrients, water and weight you choose. You decide exactly which types are shared, and you can change this at any time in the Health app or iOS Settings.</p>
+      <p>With your permission, Calokra can <strong>read</strong> workouts, active energy, resting energy, steps, sleep, height and weight from Apple Health, and <strong>write</strong> the calories, nutrients, water and weight you choose. You decide exactly which types are shared, and you can change this at any time in the Health app or iOS Settings. Height and resting energy are read only when you set up your plan.</p>
       <ul>
         <li>Workouts and weight imported from Apple Health become entries in your Calokra journal and, if you are signed in, sync to your account like other journal entries so they can appear in your trends and in Kori’s context.</li>
+        <li>If you allow AI processing, relevant workouts and weight are part of the journal data sent to Google Gemini (see section 7).</li>
         <li>We never use information from Apple Health for advertising, marketing or data mining, never sell it, and never share it with third parties except service providers that help us run Calokra under the terms in this policy.</li>
       </ul>
     </section>
@@ -146,8 +147,9 @@
       <p>Some features are powered by generative AI. When you use them, the needed information is sent over an encrypted connection to the Calokra servers and processed with Google’s Gemini API:</p>
       <ul>
         <li><strong>Online food recognition:</strong> the meal photo you choose and, if you add one, a description.</li>
-        <li><strong>Kori, food advice and summaries:</strong> your message plus relevant context from your profile and journal — for example your goals, today’s and recent meals, water, activity and weight trend — so answers fit you.</li>
+        <li><strong>Kori, food advice, progress analysis and summaries:</strong> your message, recent messages and Kori’s notes about you, plus relevant context from your profile and journal — such as your name, goals, diet, allergies, meals, water, fasting, activity and weight, including workouts and weight imported from Apple Health — so answers fit you.</li>
       </ul>
+      <p><strong>Your permission.</strong> Calokra asks for your permission before it sends anything to Google Gemini for the first time. If you decline, nothing is sent and you can still log food and use your journal. You can withdraw permission at any time in <em>Profile ▸ Privacy</em>.</p>
       <p>Google processes this data as our service provider under its API terms. We send only what each feature needs and do not include your email address. AI responses can be wrong or incomplete; please read the <a href="terms.html#medical">health disclaimer</a> in our Terms of Use.</p>
     </section>
 
@@ -155,7 +157,7 @@
       <h2><span class="num">8.</span>Who we share it with</h2>
       <p>We share personal data only as described here:</p>
       <ul>
-        <li><strong>Service providers</strong> who process data on our behalf and only on our instructions: cloud hosting and database providers; S3-compatible storage for photos; Google (Firebase Analytics, Remote Config and App Check, Google Sign-In, Gemini API and AdMob); Apple (Sign in with Apple, App Store purchases, push notifications); and an email delivery provider for verification and service emails.</li>
+        <li><strong>Service providers</strong> who process data on our behalf and only on our instructions: cloud hosting and database providers; S3-compatible storage for photos; Google (Firebase Analytics, Remote Config and App Check, Google Sign-In and Gemini API); Apple (Sign in with Apple, App Store purchases, push notifications); and an email delivery provider for verification and service emails.</li>
         <li><strong>Open Food Facts</strong>, which receives only the barcode number you scan.</li>
         <li><strong>Your partner</strong>, if you connect with one. They see only the categories you turn on — such as status, calories, meals, meal photos, water or fasting — and all of them are off until you enable them. You can change them or disconnect at any time.</li>
         <li><strong>Legal and safety reasons</strong>, when required by law or a valid legal request, or to protect the rights, safety and security of our users or others.</li>
@@ -165,12 +167,7 @@
 
     <section class="card" id="ads" data-i18n-html="p.ads">
       <h2><span class="num">9.</span>Advertising</h2>
-      <p>Calokra may offer optional rewarded ads — for example to unlock extra Kori questions on the Free plan. These ads are served by Google AdMob, which may collect device and usage information such as your IP address and ad interactions under <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google’s policies</a>.</p>
-      <ul>
-        <li>Calokra does not ask for App Tracking Transparency permission, so the advertising identifier (IDFA) is not available to AdMob through our app.</li>
-        <li>Where required (for example in the EEA, UK and Switzerland), we ask for your consent with Google’s consent form. You can review your choice in <em>Profile ▸ Privacy ▸ Ad privacy options</em>.</li>
-        <li>No journal, profile or health data is shared with advertising networks.</li>
-      </ul>
+      <p>Calokra does not show ads and contains no advertising SDK. We do not share your journal, profile or health data with advertising networks, and we do not track you across other companies’ apps and websites.</p>
     </section>
 
     <section class="card" id="perm">
@@ -223,7 +220,7 @@
         <li><strong>Access and export:</strong> export your journal as CSV in <em>Profile ▸ Privacy</em>, or ask us for a copy of your account data.</li>
         <li><strong>Correct:</strong> edit your profile and journal entries in the app.</li>
         <li><strong>Delete:</strong> delete your account in <em>Profile ▸ Account ▸ Delete Account</em>, or clear the journal on your iPhone in <em>Profile ▸ Privacy</em>.</li>
-        <li><strong>Withdraw consent:</strong> turn off Apple Health, camera, microphone or notifications in iOS Settings, change your ad privacy choice, or stop using online AI features.</li>
+        <li><strong>Withdraw consent:</strong> turn off Apple Health, camera, microphone or notifications in iOS Settings, or turn off Google Gemini processing in <em>Profile ▸ Privacy</em>.</li>
         <li><strong>Other rights:</strong> depending on where you live, you may also have the right to object to or restrict processing, to data portability, and to complain to your data-protection authority.</li>
       </ul>
       <p>To make a request, email us from the address on your account. We will reply within the time the law requires, usually within 30 days.</p>
@@ -248,7 +245,7 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <p><span data-i18n="footer.updated">Last updated</span>: <time data-date="2026-12-19" datetime="2026-12-19">December 19, 2026</time></p>
+      <p><span data-i18n="footer.updated">Last updated</span>: <time data-date="2026-12-25" datetime="2026-12-25">December 25, 2026</time></p>
       <p>© 2026 Calokra</p>
     </div>
   </footer>
